@@ -56,11 +56,11 @@ As an alternative, we can explore all the metadata of interest with the graphica
 
 Finally, let's **get some data** (I guess this is what you really want...)
 
-**single time series, freq=A, CURRENCY=USD**
+**single time series, freq=A, CURRENCY=USD**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.A.USD.EUR.SP00.A) `
- 
-**multiple time series, CURRENCY=USD, all frequencies**
+  
+**multiple time series, CURRENCY=USD, all frequencies**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.*.USD.EUR.SP00.A) ` 
 
-**multiple time series, all currecnies, freq = A OR M**
+**multiple time series, all currecnies, freq = A OR M**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A) ` 
