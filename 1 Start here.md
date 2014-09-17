@@ -1,4 +1,4 @@
-## SDMX Connectors for Scientific Software
+## SDMX Connectors for Statistical Software
 
 The SDMX Connectors project has been developed with the aim of covering the 'last mile' in SDMX implementations. 
 
