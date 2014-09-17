@@ -1,6 +1,6 @@
-The SDMX java library contains all the code for SDMX query building, data and metadata parsing and web services interaction. It has initially been developed for handling **SOAP SDMX 2.0** web services and lately modified to support **SDMX 2.1 REST** web services. Custom providers (e.g. sdmx v2.0) are supported implementing specific classes).
+The SDMX java library contains all the code for SDMX query building, data and metadata parsing and web services interaction. It has initially been developed for handling **SOAP SDMX 2.0** web services and lately modified to support **SDMX 2.1 REST** web services. 
 
-The class diagram below clarifies the role of the most important classes.
+Custom providers (e.g. sdmx v2.0) are supported implementing specific classes. The class diagram below clarifies the role of the most important classes.
 
 ![SDMX Class Diagram](https://github.com/amattioc/SDMX/blob/master/docs/resources/sdmx21.png)
 
