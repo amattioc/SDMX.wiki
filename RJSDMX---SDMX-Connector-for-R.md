@@ -6,8 +6,10 @@ All the instructions that follow refer to linux.
 The package sources are in the [RJSDMX](https://github.com/amattioc/SDMX/tree/master/RJSDMX) subtree of the project
 
 1. Copy the SDMX Java library in the **inst/java** directory of the RJSDMX source tree (for java build see ...)
-2. Check the package: from the package sources parent directory type **R CMD check RJSDMX**
-3. Build the package: from the package sources parent directory type **R CMD build RJSDMX**
+2. Check the package: from the package sources parent directory type: <br>
+**R CMD check RJSDMX**
+3. Build the package: from the package sources parent directory type: <br>
+**R CMD build RJSDMX**
 
 In the current directory you'll find a standard R package named **RJSDMX_[version].tar.gz**. The package is ready to be installed.
 
