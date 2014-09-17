@@ -1,4 +1,4 @@
-## SDMX Connectors for Scientific Software wiki
+## SDMX Connectors for Scientific Software
 
 The wiki is **in progress**....
 
