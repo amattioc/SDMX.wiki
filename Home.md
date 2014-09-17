@@ -1,1 +1,1 @@
-Welcome to the SDMX wiki!
+Start [here](https://github.com/amattioc/SDMX/wiki/1-Start-here)
