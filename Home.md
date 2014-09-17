@@ -1,3 +1,3 @@
-Welcome to the SDMX wiki!
+# Welcome to the SDMX Connectors wiki!
 
 The wiki is in progress....
