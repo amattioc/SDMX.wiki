@@ -1,4 +1,4 @@
-RJSDMX is a standard R package.
+**RJSDMX **is a standard [R](http://www.r-project.org/) package.
 
 ### How to build it
 
