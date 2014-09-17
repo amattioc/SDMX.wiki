@@ -2,6 +2,8 @@
 
 All the instructions that follow refer to linux.
 
+***
+
 ### How to build it
 The package sources are in the [RJSDMX](https://github.com/amattioc/SDMX/tree/master/RJSDMX) subtree of the project
 
@@ -15,8 +17,12 @@ The package sources are in the [RJSDMX](https://github.com/amattioc/SDMX/tree/ma
 
 In the current directory you'll find a standard R package named **RJSDMX_[version].tar.gz**. The package is ready to be installed.
 
+***
+
 ### How to install it
 Package installation in R is a simple and standard task and it can be done in several ways. For more information, from R type `help(INSTALL)` or `help("install.packages")`
+
+***
 
 ### How to use it
 
@@ -44,6 +50,14 @@ Get the list of dimensions for data flow **EXR**:
 
 `getDimensions('ECB', 'EXR')`
 
-As an alternative, we can explore all the metadata of interest with the graphical SDMX helper:
+As an alternative, we can explore all the metadata of interest with the graphical **SDMX helper**:
 
-`sdmxHelper()`
+`sdmxHelp()`
+
+Finally, let's **get some data** (I guess this is what you really want...)
+
+`tsList = getTimeSeries('ECB', 'EXR.A.USD.EUR.SP00.A) ` **single time series, freq=A, CURRENCY=USD**
+
+`tsList = getTimeSeries('ECB', 'EXR.*.USD.EUR.SP00.A) ` **multiple time series, CURRENCY=USD, all frequencies**
+
+`tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A) ` **multiple time series, all currecnies, freq = A OR M**
