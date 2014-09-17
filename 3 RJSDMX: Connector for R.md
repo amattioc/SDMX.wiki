@@ -19,3 +19,31 @@ In the current directory you'll find a standard R package named **RJSDMX_[versio
 Package installation in R is a simple and standard task and it can be done in several ways. For more information, from R type `help(INSTALL)` or `help("install.packages")`
 
 ### How to use it
+
+As a preliminary step, **the package has to be loaded**:
+
+`library(RJSDMX)`
+
+**Help pages** can be obtained in the usual way:
+
+`help(RJSDMX)`
+
+Get the list of **available data providers**:
+
+`getProviders()`
+
+Get the list of available data flows for data provider **ECB**:
+
+`getFlows('ECB')`
+
+If we want to refine the search with a **search pattern**:
+
+`getFlows('ECB', '*Exchange*')`
+
+Get the list of dimensions for data flow **EXR**:
+
+`getDimensions('ECB', 'EXR')`
+
+As an alternative, we can explore all the metadata of interest with the graphical SDMX helper:
+
+`sdmxHelper()`
