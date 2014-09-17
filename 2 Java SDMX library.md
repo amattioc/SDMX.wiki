@@ -9,11 +9,14 @@ The class diagram below clarifies the role of the most important classes.
 ### How to build it
 The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/JAVA) subtree of the project
 
-1. To clean the subtree type:<br>
+1. To clean the subtree, type:<br>
 `ant clean`
 
-2. To build the java library type:<br>
-`ant`
+2. To compile the code, type:<br>
+`ant SDMX`
+
+2. To build and install the java library, type:<br>
+`ant dist`
 
 This will also copy the generated jar file in the **dist** subdir and in the correct library directories of each connector.
 
