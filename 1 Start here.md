@@ -11,4 +11,4 @@ As you can see from the architectural overview diagram below, all the plugins sh
 
 ![My image](https://github.com/amattioc/SDMX/blob/master/docs/resources/sdmx.png)
 
-All the information for building, installing and using the SDMX Connectors can be found in the Wiki pages dedicated to the java core library or to specific plugin.
+All the information for building, installing and using the SDMX Connectors can be found in the Wiki pages dedicated to the java core library or to the specific plugin.
