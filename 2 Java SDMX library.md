@@ -16,7 +16,15 @@ The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/
 This will also copy the generated jar file in the **dist** subdir and in the correct library directories of each connector.
 
 ### How to use it
-The java library can be used inside the specific connector (see wiki pages for each of them), as a Java component in hosting Java projects, or as a standalone java application. An example of this use case is for command line SDMX queries:
+The java library can be used:
+
+* inside the specific connector (see wiki pages for each of them) 
+* as a Java component in hosting Java projects
+* as a standalone java application, for command line interactions
+
+An example of the last use case follows:
 
 ` java -classpath SDMX.jar it.bankitalia.reri.sia.util.GetTimeSeries ECB EXR.A.USD.EUR.SP00.A`
+or
+`  java -classpath SDMX.jar it.bankitalia.reri.sia.sdmx.helper.SDMXHelper`
 
