@@ -4,7 +4,7 @@ Today, **only the 2.1 REST support is published**, because the development of th
 
 The class diagram below clarifies the role of the most important classes.
 
-![SDMX Class Diagram](https://github.com/amattioc/SDMX/blob/master/docs/resources/sdmx_cd.jpg)
+![SDMX Class Diagram](https://github.com/amattioc/SDMX/blob/master/docs/resources/sdmx21.png)
 
 ### How to build it
 The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/JAVA) subtree of the project
