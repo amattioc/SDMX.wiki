@@ -1,4 +1,4 @@
-## Welcome to the SDMX Connectors wiki!
+## SDMX Connectors for Scientific Software wiki
 
 The wiki is **in progress**....
 
