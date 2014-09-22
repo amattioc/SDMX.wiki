@@ -5,7 +5,7 @@ Custom providers (e.g. sdmx v2.0) are supported implementing specific classes. T
 ![SDMX Class Diagram](https://github.com/amattioc/SDMX/blob/master/docs/resources/sdmx21.png)
 
 ### How to build it
-The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/JAVA) subtree of the project
+The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/JAVA) subtree of the project. We describe the steps for building by means of the ant tool. You can nevertheless use your favourite ide or tools for accomplishing this task.
 
 1. To clean the subtree, type:<br>
 `ant clean`
@@ -17,6 +17,8 @@ The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/
 `ant dist`
 
 This will also copy the generated jar file in the **dist** subdir and in the correct library directories of each connector.
+
+Note that it is also possible to build the project just using the JDK **javac **and **jar** standard commands. Refer to the JDK documentation for how to use them.
 
 ### How to use it
 The java library can be used:
