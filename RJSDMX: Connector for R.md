@@ -7,7 +7,7 @@ All the instructions that follow refer to linux.
 ### How to build it
 The package sources are in the [RJSDMX](https://github.com/amattioc/SDMX/tree/master/RJSDMX) subtree of the project
 
-1. Copy the SDMX Java library in the **inst/java** directory of the RJSDMX source tree (for java build see [Java SDMX library](https://github.com/amattioc/SDMX/wiki/Java-SDMX-library))
+1. Copy the SDMX Java library in the **inst/java** directory of the RJSDMX source tree (for java build see [Java SDMX library](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library))
 
 2. Check the package: from the package sources parent directory type: <br>
 **R CMD check RJSDMX**
