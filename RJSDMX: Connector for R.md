@@ -20,7 +20,17 @@ In the current directory you'll find a standard R package named **RJSDMX_[versio
 ***
 
 ### How to install it
+
+* **From CRAN** (http://cran.r-project.org/web/packages/RJSDMX/index.html):
+
 Package installation in R is a simple and standard task and it can be done in several ways. For more information, from R type `help(INSTALL)` or `help("install.packages")`
+
+* **From github** :
+
+The latest package level can also be installed directly from the github repository, by means of the **devtools** package.
+
+`require(devtools)` <br>
+`install_github(repo = "SDMX", username = "amattioc", subdir = "RJSDMX")`
 
 ***
 
