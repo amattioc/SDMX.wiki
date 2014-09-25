@@ -32,6 +32,14 @@ The latest package level can also be installed directly from the github reposito
 `require(devtools)` <br>
 `install_github(repo = "SDMX", username = "amattioc", subdir = "RJSDMX")`
 
+> NOTE:
+>
+>if the Multiarch (**i386**, **x64**) installation does not work on Windows 64bit, <br>
+unset the **JAVA_HOME** environment variable before loading **rJava** or attempting to install
+>
+>`if (Sys.getenv("JAVA_HOME")!="") Sys.setenv(JAVA_HOME="")`
+>
+
 ***
 
 ### How to use it
