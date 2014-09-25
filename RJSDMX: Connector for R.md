@@ -21,7 +21,7 @@ In the current directory you'll find a standard R package named **RJSDMX_[versio
 
 ### How to install it
 
-* **From CRAN** (http://cran.r-project.org/web/packages/RJSDMX/index.html):
+* **From [CRAN](http://cran.r-project.org/web/packages/RJSDMX/index.html)**: 
 
 Package installation in R is a simple and standard task and it can be done in several ways. For more information, from R type `help(INSTALL)` or `help("install.packages")`
 
@@ -82,3 +82,7 @@ Finally, let's **get some data** (I guess this is what you really want...)
 
 **multiple time series, all currecnies, freq = A OR M**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
+
+> NOTE about the package configuration:
+>
+> By default the package uses the configuration file (**configuration.properties**) that is stored in the package **inst** directory. If you want to  change the configuration you can modify this file. If you want to point to a different configuration file, refer to the main configuration page of this wiki.
