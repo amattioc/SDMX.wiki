@@ -1,1 +1,1 @@
-The configuration of the java library has impacts on the behaviour of all the connectors and can be modified by means of the [configuration.properties](https://github.com/amattioc/SDMX/JAVA/configuration.properties)
+The configuration of the java library has impacts on the behaviour of all the connectors and can be modified by means of the [configuration.properties](https://github.com/amattioc/SDMX/blob/master/JAVA/configuration.properties) file.
