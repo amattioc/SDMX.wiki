@@ -1,1 +1,30 @@
+## Configuration file behaviour
 The configuration of the java library has impacts on the behaviour of all the connectors and can be modified by means of the [configuration.properties](https://github.com/amattioc/SDMX/blob/master/JAVA/configuration.properties) file.
+
+The connector reads the configuration just once, when the java library is first loaded by the JVM.
+
+## Configuration file location
+The connector looks for the configuration file in the current directory directory first and, if the file is not found, it tries to read the **SDMX_CONF** environment variable. If this variable is not set or the file is not found again, a default configuration is applied (this configuration should fit most environments anyway). 
+
+## Configuring log and trace
+The tracing level is set, by default, to **INFO** and writes to stdout. To modify it you can change the following parameters:
+
+`SDMX.level = FINER` <br>
+`### Logging configuration` <br>
+`#handlers= java.util.logging.FileHandler` <br>
+`handlers= java.util.logging.ConsoleHandler` <br>
+`java.util.logging.ConsoleHandler.level = FINER` <br>
+`java.util.logging.ConsoleHandler.formatter = java.util.logging.SimpleFormatter` <br>
+
+You can modify the trace level, format and destination. Refer to the Java Util Logging documentation for details.
+## Network settings
+If you have to use the connectors through a proxy, you can add the following entries to the configuration file:
+
+`#### Network configuration` <br>
+`http.proxy.name0 = **yourProxyHostname:yourProxyPort**` <br>
+`http.proxy.name0.urls = sdw-ws.ecb.europa.eu,stats.oecd.org,dbsonline.bis.org,ec.europa.eu,sdw-wsrest.ecb.europa.eu` <br>
+
+If needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name1**, **http.proxy.name1.urls**, etc.
+
+## Other settings
+
