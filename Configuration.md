@@ -48,6 +48,6 @@ If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be in
 
 `javax.net.ssl.trustStore = full/path/to/your/KeyStore`
 
-If you want to temporarily disable certificate check (this is useful for testing purposes, but not advisable in general), you can do it using the following property:
+If you want to temporarily disable certificate check (this is useful for testing purposes, but **not advisable** in general), you can do it using the following property:
 
 `ssl.disable.cert.check = false`
