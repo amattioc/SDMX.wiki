@@ -21,10 +21,33 @@ You can modify the trace level, format and destination. Refer to the Java Util L
 If you have to use the connectors through a proxy, you can add the following entries to the configuration file:
 
 `#### Network configuration` <br>
-`http.proxy.name0 = **yourProxyHostname:yourProxyPort**` <br>
+`http.proxy.name0 = yourProxyHostname:yourProxyPort` <br>
 `http.proxy.name0.urls = sdw-ws.ecb.europa.eu,stats.oecd.org,dbsonline.bis.org,ec.europa.eu,sdw-wsrest.ecb.europa.eu` <br>
 
 If needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name1**, **http.proxy.name1.urls**, etc.
 
-## Other settings
+If your proxy needs authentication (we only support kerberos and basic type), you can specify it by the following entries:
 
+**KERBEROS**
+
+`http.auth.preference = Kerberos  ` <br>
+`java.security.krb5.conf = yourKRB5ConfigurationFile` <br>
+`java.security.auth.login.config = yourJAASLoginConfigurationFile` <br>
+
+**BASIC**
+
+`http.auth.preference = basic ` <br>
+`http.auth.user = yourDomain\\yourUser (OPTIONAL)` <br>
+`http.auth.pw = yourPassword (OPTIONAL)` <br>
+
+> NOTE about basic authentication:  <br>
+> It is not advisable to leave the password in a plain text file. For this reason, if the user and password fields are not filled, the connector will open and small form at startup, asking for proxy credentials.
+
+## Other settings
+If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be instructed for using a keystore where the provider certificates have been loaded. In this case you can use the following configuration property:
+
+`javax.net.ssl.trustStore = full/path/to/your/KeyStore`
+
+If you want to temporarily disable certificate check (this is useful for testing purposes, but not advisable in general), you can do it using the following property:
+
+`ssl.disable.cert.check = false`
