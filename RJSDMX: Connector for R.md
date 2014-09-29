@@ -77,10 +77,10 @@ Finally, let's **get some data** (I guess this is what you really want...)
 **single time series, freq=A, CURRENCY=USD**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.A.USD.EUR.SP00.A') `
   
-**multiple time series, CURRENCY=USD, all frequencies**  <br>
-`tsList = getTimeSeries('ECB', 'EXR.*.USD.EUR.SP00.A') ` 
+**multiple time series, FREQUENCY=A (annual), all currencies**  <br>
+`tsList = getTimeSeries('ECB', 'EXR.A.*.EUR.SP00.A') ` 
 
-**multiple time series, all currecnies, freq = A OR M**  <br>
+**multiple time series, all currencies, freq = A or M (monthly)**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
 
 > NOTE about the package configuration:
