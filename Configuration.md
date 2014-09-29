@@ -10,10 +10,10 @@ The configuration of the java library has impacts on the behaviour of all the co
 The connector reads the configuration just once, when the java library is first loaded by the JVM.
 
 ## Configuration file location
-The connector looks for the configuration file in the current directory directory first and, if the file is not found, it tries to read the **SDMX_CONF** environment variable. If this variable is not set or the file is not found again, a default configuration is applied (this configuration should fit most environments anyway). 
+The connector looks for the configuration file in the current directory first and, if the file is not found, it tries to read the **SDMX_CONF** environment variable. If this variable is not set or the file is not found again, a default configuration is applied (default configuration should fit most environments, anyway). 
 
 ## Configuring log and trace
-The tracing level is set, by default, to **INFO** and writes to stdout. To modify it you can change the following parameters:
+The tracing level is set, by default, to **INFO** and writes to stdout. To modify it you can change some of the following parameters:
 
 `SDMX.level = FINER` <br>
 `### Logging configuration` <br>
