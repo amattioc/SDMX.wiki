@@ -47,7 +47,7 @@ If your proxy needs authentication (we only support kerberos and basic type), yo
 `http.auth.pw = yourPassword (OPTIONAL)` <br>
 
 > NOTE about basic authentication:  <br>
-> It is not advisable to leave the password in a plain text file. For this reason, if the user and password fields are not filled, the connector will open and small form at startup, asking for proxy credentials.
+> It is not advisable to leave the password in a plain text file. For this reason, if basic auth is configured, but user and password fields are not filled, the connector will interactively ask for proxy credentials at startup.
 
 ## Other settings
 If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be instructed for using a keystore where the provider certificates have been loaded. In this case you can use the following configuration property:
