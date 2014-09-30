@@ -8,6 +8,6 @@ The java library is currently built with the **JDK 1.6**, for compatibility with
 The RJSDMX package is built and tested with **R3**. Anyway there shouldn't be any problems running it with lower versions of R.
 
 ## MATLAB
-The Connector for MATLAB has been tested on MATLAB R2013A
+The Connector for MATLAB has been tested on MATLAB **R2013A**
 
 ## SAS
