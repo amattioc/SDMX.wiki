@@ -1,18 +1,21 @@
 **MatSDMX** is the MATLAB Connector for SDMX. 
 
-All the instructions that follow refer to linux, but they can easily be adapted to windows installations.
+All the instructions that follow refer to linux, but they can easily be adapted to Windows installations.
 
 ***
 
 ### How to build it
-The only part of the connector that needs to be built is the JAVA library. Instructions can be found [here](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library)
+The only part of the connector that needs to be built is the Java library. Instructions can be found [here](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library)
 
 ***
 
 ### How to install it
 
-1. Add the m-files to the **MATLAB search  path**. This task can be accomplished in different ways. You can refer to the MATLAB documentation for the most suitable way: http://www.mathworks.it/it/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html
+1. Add the m-files to the **MATLAB search  path**. This task can be accomplished in different ways. You can refer to the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html#btpajlw ) for the most suitable way.
 
+2. Add the Java library to the MATLAB **static classpath**. The steps are described in the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html )
+
+> NOTE: Adding the Java library to the **dynamic classpath** can cause unexpected classloading problems.
 ***
 
 ### How to use it
