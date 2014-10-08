@@ -11,6 +11,7 @@ The only part of the connector that needs to be built is the JAVA library. Instr
 
 ### How to install it
 
+1. Add the m-files to the **MATLAB search  path**. This task can be accomplished in different ways. You can refer to the MATLAB documentation for the most suitable way: http://www.mathworks.it/it/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html
 
 ***
 
