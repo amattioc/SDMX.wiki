@@ -21,45 +21,39 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 ### How to use it
 
-As a preliminary step, **the package has to be loaded**:
-
-`library(RJSDMX)`
-
 **Help pages** can be obtained in the usual way:
 
-`help(RJSDMX)`
+`doc MatSDMX`
 
 Get the list of **available data providers**:
 
-`getProviders()`
+`getProviders`
 
 Get the list of available data flows for data provider **ECB**:
 
-`getFlows('ECB')`
+`flows=getFlows('ECB')`
 
 If we want to refine the search with a **search pattern**:
 
-`getFlows('ECB', '*Exchange*')`
+`exr=getFlows('ECB', '*Exchange*')`
 
 Get the list of dimensions for data flow **EXR**:
 
-`getDimensions('ECB', 'EXR')`
+`dims=getDimensions('ECB', 'EXR')`
 
 As an alternative, we can explore all the metadata of interest with the graphical **SDMX helper**:
 
-`sdmxHelp()`
+`sdmxHelp`
 
 Finally, let's **get some data** (I guess this is what you really want...)
 
 **single time series, freq=A, CURRENCY=USD**  <br>
-`tsList = getTimeSeries('ECB', 'EXR.A.USD.EUR.SP00.A') `
+`result = getTimeSeries('ECB', 'EXR.A.USD.EUR.SP00.A') `
   
 **multiple time series, FREQUENCY=A (annual), all currencies**  <br>
-`tsList = getTimeSeries('ECB', 'EXR.A.*.EUR.SP00.A') ` 
+`result = getTimeSeries('ECB', 'EXR.A.*.EUR.SP00.A') ` 
 
 **multiple time series, all currencies, freq = A or M (monthly)**  <br>
-`tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
+`result = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
 
-> NOTE about the package configuration:
->
-> By default the package uses the configuration file (**configuration.properties**) that is stored in the package **inst** directory. If you want to  change the configuration you can modify this file. If you want to point to a different configuration file, refer to the main configuration page of this wiki.
+> NOTE: data calls will return a **cell array** of **timeseries** classes.  The time series metadata is stored in the **UserData** slot (the dimensions) and in the **DataInfo.UserData** slot (the attributes)
