@@ -16,6 +16,7 @@ The only part of the connector that needs to be built is the Java library. Instr
 2. Add the Java library to the MATLAB **static classpath**. The steps are described in the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065)
 
 > NOTE: Adding the Java library to the **dynamic classpath** can cause unexpected classloading problems.
+
 ***
 
 ### How to use it
