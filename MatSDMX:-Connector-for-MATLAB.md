@@ -5,7 +5,7 @@ All the instructions that follow refer to linux, but they can easily be adapted 
 ***
 
 ### How to build it
-The only part of the connector that needs a build step is the JAVA library. Instructions can be found [here](https://github.com/amattioc/SDMX/wiki/MatSDMX%3A-Connector-for-MATLAB/_edit)
+The only part of the connector that needs a build step is the JAVA library. Instructions can be found [here](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library)
 
 ***
 
