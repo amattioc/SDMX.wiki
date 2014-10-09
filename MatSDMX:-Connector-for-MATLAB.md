@@ -56,4 +56,5 @@ Finally, let's **get some data** (I guess this is what you really want...)
 **multiple time series, all currencies, freq = A or M (monthly)**  <br>
 `result = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
 
+
 > NOTE: data calls will return a **cell array** of **timeseries** classes.  The time series metadata is stored in the **UserData** slot (the dimensions) and in the **DataInfo.UserData** slot (the attributes)
