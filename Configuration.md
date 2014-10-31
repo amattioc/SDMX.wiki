@@ -28,7 +28,7 @@ If you have to use the connectors through a proxy, you can add the following ent
 
 `#### Network configuration` <br>
 `http.proxy.name0 = yourProxyHostname:yourProxyPort` <br>
-`http.proxy.name0.urls = sdw-ws.ecb.europa.eu,stats.oecd.org,sdmx.istat.it,sdmxws.imf.org,dbsonline.bis.org,ec.europa.eu,www.ilo.org,sdw-wsrest.ecb.europa.eu` <br>
+`http.proxy.name0.urls = sdw-ws.ecb.europa.eu,stats.oecd.org,sdmx.istat.it,sdmxws.imf.org,ec.europa.eu,www.ilo.org,sdw-wsrest.ecb.europa.eu` <br>
 
 If needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name1**, **http.proxy.name1.urls**, etc.
 
