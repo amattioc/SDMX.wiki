@@ -33,7 +33,7 @@ An example will be **EXR.A.USD.EUR.SP00.A**, that means:
 ## Special keys
 Two special keys are supported in the data queries:
 
-1. The wildcard '*' (or empty character) means **all the available codes**
+1. The wildcard '\*' (or empty character) means **all the available codes**
 2. The '+' (or '|' character) means a logic **OR** and can be used to query multiple codes.
 
 Examples of usage for this characters:
