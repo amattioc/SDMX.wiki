@@ -1,8 +1,8 @@
-`# select years`
-`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000', '2001')`
-`# select months`
-`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-01', '2000-12')`
-`# select quarters`
-`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-Q1', '2000-Q2')`
-`# select days`
+`# select years`<br>
+`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000', '2001')`<br>
+`# select months`<br>
+`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-01', '2000-12')`<br>
+`# select quarters`<br>
+`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-Q1', '2000-Q2')`<br>
+`# select days`<br>
 `getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-01-01', '2000-01-31')`
