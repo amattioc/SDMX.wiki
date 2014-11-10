@@ -14,8 +14,18 @@ Let's use the **EXR** dataflow from ECB as an example. The [DSD](http://sdw-wsre
 
 This means that, in order to uniquely identify a resource in this dataflow, the identifier will have to contain 5 tokens (you can think of this dataflow as a DB table whos primary key is made of 5 columns).
 
-The tokens that have to be used are the ones that are declared in the codelist associated to every single dimension. Take the **FREQ** dimension as an example: the codelist for it is the [CL_FREQ](http://sdw-wsrest.ecb.europa.eu/service/codelist/ECB/CL_FREQ/1.0).
+The tokens that have to be used are the codes declared in the codelist associated to every single dimension. Take the **FREQ** dimension as an example: the codelist for it is the [CL_FREQ](http://sdw-wsrest.ecb.europa.eu/service/codelist/ECB/CL_FREQ/1.0).
 
+So, if we want to retrieve a time series from the EXR dataflow, we'll have to build a resource identifier that is madde of **6 tokens**: one representing the flow (always the first) and the other representing legal values for each dimension, **in the very same order as they are declared in the DSD of the flow**
+
+An example will be: **EXR.A.USD.EUR.SP00.A** that means:
+
+* **EXR**: the flow
+* **A**: code for _FREQ _dimension
+* **USD**: code for _CURRENCY _dimension
+* **EUR**: code for _CURRENCY_DENOM_ dimension
+* **SP00**: code for _EXR_TYPE_ dimension
+* **A**: code for _EXR_SUFFIX_ dimension
 
 ## Adding time constraints
 The time constraints can be added in various formats. Following you can check some of them.
