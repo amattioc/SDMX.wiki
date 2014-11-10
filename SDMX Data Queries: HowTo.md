@@ -17,13 +17,13 @@ This means that, in order to uniquely identify a resource in this dataflow, the 
 
 The tokens that have to be used to identify dimension values are the codes declared in the codelist associated to every single dimension. Take the **FREQ** dimension as an example: the codelist for it is the [CL_FREQ](http://sdw-wsrest.ecb.europa.eu/service/codelist/ECB/CL_FREQ/1.0).
 
-So, if we want to retrieve a time series from the EXR dataflow, we'll have to build a resource identifier that is madde of **6 tokens**: one representing the flow (always the first) and the other representing legal values for each dimension, **in the very same order as they are declared in the DSD of the flow**
+So, if we want to retrieve a time series from the EXR dataflow, we'll have to build a resource identifier that is made of **6 tokens**: one representing the flow (always the first) and the others representing legal values for each dimension, **in the very same order as they are declared in the DSD of the flow**
 
 An example will be **EXR.A.USD.EUR.SP00.A**, that means:
 
 * **EXR**: the flow
 * **A**: code for _FREQ_ dimension
-* **USD**: code for _CURRENCY _dimension
+* **USD**: code for _CURRENCY_ dimension
 * **EUR**: code for _CURRENCY_DENOM_ dimension
 * **SP00**: code for _EXR_TYPE_ dimension
 * **A**: code for _EXR_SUFFIX_ dimension
