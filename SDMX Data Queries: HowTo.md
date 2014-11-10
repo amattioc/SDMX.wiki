@@ -1,5 +1,6 @@
 1. _[Creating data constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#creating-data-constraints)_ <br>
-2. _[Adding time constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#adding-time-constraints)_ <br>
+1. _[Special keys](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#creating-data-constraints)_ <br>
+2. _[Adding time constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#special-keys)_ <br>
 
 ## Creating data constraints
 A data query is a sequence of tokens that uniquely identify the resource in the SDMX provider. We'll refer to this sequence as the **SDMX identifier** of the resource. The identifier depends on the structure (DSD) of the dataflow that contains the resource.
