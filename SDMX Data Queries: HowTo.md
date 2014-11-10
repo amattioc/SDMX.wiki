@@ -33,13 +33,16 @@ An example will be **EXR.A.USD.EUR.SP00.A**, that means:
 ## Special keys
 Two special keys are supported in the data queries:
 
-1. The wildcard '*' (or empty character) means _all the available codes_
+1. The wildcard '*' (or empty character) means **all the available codes**
 2. The '+' (or '|' character) means a logic **OR** and can be used to query multiple codes.
 
 Examples of usage for this characters:
 
-`**EXR..USD.EUR.SP00.A** means all available frequencies, and is equivalent to **EXR.*.USD.EUR.SP00.A**`
-`**EXR.A+M.USD.EUR.SP00.A** means Annual and Monthly frequencies, and is equivalent to **EXR.A|M.USD.EUR.SP00.A**`
+`**EXR..USD.EUR.SP00.A**` or `**EXR.*.USD.EUR.SP00.A**`
+queries all available frequencies
+
+`**EXR.A+M.USD.EUR.SP00.A**` or `**EXR.A|M.USD.EUR.SP00.A**`
+queries Annual and Monthly frequencies
 
 ## Adding time constraints
 The time constraints can be added in various formats. Following you can check some of them.
