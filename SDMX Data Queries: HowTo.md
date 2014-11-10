@@ -1,4 +1,4 @@
-1. _[Creating data constraints](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-behaviour)_ <br>
+1. _[Creating data constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#creating-data-constraints)_ <br>
 1. _[Adding time constraints](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-behaviour)_ <br>
 
 ## Creating data constraints
