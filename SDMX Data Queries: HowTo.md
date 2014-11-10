@@ -38,10 +38,10 @@ Two special keys are supported in the data queries:
 
 Examples of usage for this characters:
 
-`**EXR..USD.EUR.SP00.A**` or `**EXR.*.USD.EUR.SP00.A**`
+`EXR..USD.EUR.SP00.A` or `EXR.*.USD.EUR.SP00.A`
 queries all available frequencies
 
-`**EXR.A+M.USD.EUR.SP00.A**` or `**EXR.A|M.USD.EUR.SP00.A**`
+`EXR.A+M.USD.EUR.SP00.A` or `EXR.A|M.USD.EUR.SP00.A`
 queries Annual and Monthly frequencies
 
 ## Adding time constraints
