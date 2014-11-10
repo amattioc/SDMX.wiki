@@ -18,7 +18,7 @@ The tokens that have to be used are the codes declared in the codelist associate
 
 So, if we want to retrieve a time series from the EXR dataflow, we'll have to build a resource identifier that is madde of **6 tokens**: one representing the flow (always the first) and the other representing legal values for each dimension, **in the very same order as they are declared in the DSD of the flow**
 
-An example will be: **EXR.A.USD.EUR.SP00.A** that means:
+An example will be **EXR.A.USD.EUR.SP00.A**, that means:
 
 * **EXR**: the flow
 * **A**: code for _FREQ_ dimension
@@ -26,6 +26,9 @@ An example will be: **EXR.A.USD.EUR.SP00.A** that means:
 * **EUR**: code for _CURRENCY_DENOM_ dimension
 * **SP00**: code for _EXR_TYPE_ dimension
 * **A**: code for _EXR_SUFFIX_ dimension
+
+> NOTE: not every combination of legal dimension codes is actually associated to a resource. Some combination, though valid, produce no results (or, in 2.1 providers, can return an HTTP 400 error code).
+
 
 ## Adding time constraints
 The time constraints can be added in various formats. Following you can check some of them.
