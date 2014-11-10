@@ -1,7 +1,6 @@
 1. _[Creating data constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#creating-data-constraints)_ <br>
 2. _[Special keys](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#creating-data-constraints)_ <br>
 3. _[Adding time constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#special-keys)_ <br>
-4. _[References](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#references)_ <br>
 
 ## Creating data constraints
 A data query is a sequence of tokens that uniquely identify the resource in the SDMX provider. We'll refer to this sequence as the **SDMX identifier** of the resource. The identifier depends on the structure (DSD) of the dataflow that contains the resource.
@@ -57,6 +56,3 @@ The time constraints can be added in various formats. Following you can check so
 `# select days`<br>
 `getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-01-01', '2000-01-31')`
 
-## References
-
-http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1
