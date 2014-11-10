@@ -1,3 +1,9 @@
+1. _[Creating data constraints](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-behaviour)_ <br>
+1. _[Adding time constraints](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-behaviour)_ <br>
+
+## Creating data constraints
+
+## Adding time constraints
 `# select years`<br>
 `getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000', '2001')`<br>
 `# select months`<br>
