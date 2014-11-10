@@ -21,7 +21,7 @@ So, if we want to retrieve a time series from the EXR dataflow, we'll have to bu
 An example will be: **EXR.A.USD.EUR.SP00.A** that means:
 
 * **EXR**: the flow
-* **A**: code for _FREQ _dimension
+* **A**: code for _FREQ_ dimension
 * **USD**: code for _CURRENCY _dimension
 * **EUR**: code for _CURRENCY_DENOM_ dimension
 * **SP00**: code for _EXR_TYPE_ dimension
