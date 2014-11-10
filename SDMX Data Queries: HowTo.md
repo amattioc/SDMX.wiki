@@ -4,6 +4,8 @@
 ## Creating data constraints
 
 ## Adding time constraints
+The time constraints can be added in various formats. Following you can check some of them.
+
 `# select years`<br>
 `getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000', '2001')`<br>
 `# select months`<br>
