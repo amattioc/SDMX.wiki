@@ -33,16 +33,22 @@ An example will be **EXR.A.USD.EUR.SP00.A**, that means:
 ## Special keys
 Two special keys are supported in the data queries:
 
-1. The wildcard (** \* **) 
+1. The wildcard '*' (or empty character) means _all the available codes_
+2. The '+' (or '|' character) means a logic **OR** and can be used to query multiple codes.
+
+Examples of usage for this characters:
+
+`**EXR..USD.EUR.SP00.A** means all available frequencies, and is equivalent to **EXR.*.USD.EUR.SP00.A**`
+`**EXR.A+M.USD.EUR.SP00.A** means Annual and Monthly frequencies, and is equivalent to **EXR.A|M.USD.EUR.SP00.A**`
 
 ## Adding time constraints
 The time constraints can be added in various formats. Following you can check some of them.
 
 `# select years`<br>
-`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000', '2001')`<br>
+`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000', '2001')`<br>
 `# select months`<br>
-`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-01', '2000-12')`<br>
+`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-01', '2000-12')`<br>
 `# select quarters`<br>
-`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-Q1', '2000-Q2')`<br>
+`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-Q1', '2000-Q2')`<br>
 `# select days`<br>
-`getSDMX('ECB', 'EXR..USD.EUR.SP00.A', '2000-01-01', '2000-01-31')`
+`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-01-01', '2000-01-31')`
