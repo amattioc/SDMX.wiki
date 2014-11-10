@@ -30,6 +30,10 @@ An example will be **EXR.A.USD.EUR.SP00.A**, that means:
 
 > NOTE: not every combination of legal dimension codes is actually associated to a resource. Some combination, though valid, produce no results (or, in 2.1 providers, can return an HTTP 400 error code).
 
+## Special keys
+Two special keys are supported in the data queries:
+
+1. The wildcard (**\***
 
 ## Adding time constraints
 The time constraints can be added in various formats. Following you can check some of them.
