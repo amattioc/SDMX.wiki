@@ -18,5 +18,17 @@ The only part of the connector that needs to be built is the Java library. Instr
 ***
 
 ### How to use it
+Calling the graphical **SDMX helper**:
 
-IN PROGRESS
+`%sdmxhelp;`
+
+Get data (and, optionally, metadata):
+
+**single time series, freq=A, CURRENCY=USD**  <br>
+`%gettimeseries(provider="ECB", tsKey="EXR.A.USD.EUR.SP00.A"); `
+  
+**multiple time series, FREQUENCY=A (annual), all currencies**  <br>
+`%gettimeseries(provider="ECB", tsKey="EXR.A.*.EUR.SP00.A"); ` 
+
+**get data and metadata**  <br>
+`%gettimeseries(provider="ECB", tsKey="EXR.A.*.EUR.SP00.A", metadata=1); ` 
