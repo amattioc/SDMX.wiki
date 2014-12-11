@@ -5,7 +5,7 @@ All the instructions that follow refer to linux, but they can be easily adapted 
 ***
 
 ### How to build it
-The only part of the connector that needs to be built is the Java library. Instructions can be found [here](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library#how-to-build-it)
+The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library#how-to-build-it)
 
 ***
 
