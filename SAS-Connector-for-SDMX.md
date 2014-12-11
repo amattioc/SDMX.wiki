@@ -32,3 +32,5 @@ Get data (and, optionally, metadata):
 
 **get data and metadata**  <br>
 `%gettimeseries(provider="ECB", tsKey="EXR.A.*.EUR.SP00.A", metadata=1); ` 
+
+> NOTE: data results will be stored to a **sdmxdata** dataset. If enabled, metadata results will be stored to **sdmxmetadata**
