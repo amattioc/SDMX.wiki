@@ -11,7 +11,9 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 ### How to install it
 
-IN PROGRESS
+1. The SDMX Java library needs to be added to the CLASSPATH that is configured in SAS. This can be either achieved by modifying the system CLASSPATH or by changing the SAS configuration.
+
+2. The SDMX functions are standard SAS macros. They can be loaded manually every time you want to use them, or you can set up an autocall library. 
 
 ***
 
