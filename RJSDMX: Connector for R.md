@@ -83,6 +83,7 @@ Finally, let's **get some data** (I guess this is what you really want...)
 **multiple time series, all currencies, freq = A or M (monthly)**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
 
+
 > NOTE about the package configuration:
 >
-> By default the package uses the configuration file (**configuration.properties**) that is installed from the source inst/ directory into R library package directory.  If you want to  change the configuration for all users of the package in this library then you can modify this file. If you want to point to a different configuration file, refer to the main configuration page of this wiki. (Individual users can also specify a configuration file in their home directory (~/.SdmxClient in Linux).
+> By default the package uses the configuration file (**configuration.properties**) that is installed from the source inst/ directory into R library package directory.  If you want to  change the configuration for all users of the package in this library then you can modify this file. If you want to point to a different configuration file, refer to the main [configuration](https://github.com/amattioc/SDMX/wiki/Configuration) page of this wiki. (Individual users can also specify a configuration file in their home directory).
