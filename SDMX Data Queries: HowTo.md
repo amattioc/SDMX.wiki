@@ -19,7 +19,7 @@ The tokens that have to be used to identify dimension values are the codes decla
 
 So, if we want to retrieve a time series from the EXR dataflow, we'll have to build a resource identifier that is made of **6 tokens**: one representing the flow (always the first) and the others representing legal values for each dimension, **in the very same order as they are declared in the DSD of the flow**
 
-An example will be **EXR.A.USD.EUR.SP00.A**, that means:
+An example is **EXR.A.USD.EUR.SP00.A**, that means:
 
 * **EXR**: the flow
 * **A**: code for _FREQ_ dimension
@@ -28,10 +28,10 @@ An example will be **EXR.A.USD.EUR.SP00.A**, that means:
 * **SP00**: code for _EXR_TYPE_ dimension
 * **A**: code for _EXR_SUFFIX_ dimension
 
-> NOTE: not every combination of legal dimension codes is actually associated to a resource. Some combination, though valid, produce no results (or, in 2.1 providers, can return an HTTP 400 error code).
+> NOTE: not every combination of legal dimension codes is actually associated to a resource. Some combinations, though valid, produce no results (or, in 2.1 providers, they return an HTTP 404 error code).
 
 ## Special keys
-Two special keys are supported in the data queries:
+Two special keys are supported in data queries:
 
 1. The wildcard '\*' (or empty character) means **all the available codes**
 2. The '+' (or '|' character) means a logic **OR** and can be used to query multiple codes.
