@@ -61,3 +61,8 @@ The time constraints can be added in various formats. Following you can check so
 ## Useful Links
 
 * EUROSTAT: http://ec.europa.eu/eurostat/web/sdmx-web-services/about-eurostat-data
+* ECB: http://sdw-wsrest.ecb.europa.eu/documentation/index.jsp
+* INEGI: http://www.inegi.org.mx/inegi/contenidos/servicios/sdmx/
+* OECD: http://stats.oecd.org/Sdmxws/sdmx.asmx
+* IMF: http://sdmxws.imf.org/Gateway2/Help.aspx
+* ABS: http://stat.abs.gov.au/sdmxws/sdmx.asmx
