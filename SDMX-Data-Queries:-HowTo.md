@@ -57,3 +57,6 @@ The time constraints can be added in various formats. Following you can check so
 `# select days`<br>
 `getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-01-01', '2000-01-31')`
 
+## Useful Links
+
+* EUROSTAT: http://ec.europa.eu/eurostat/web/sdmx-web-services/about-eurostat-data
