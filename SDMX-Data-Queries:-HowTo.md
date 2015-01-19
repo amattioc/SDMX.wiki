@@ -60,17 +60,17 @@ The time constraints can be added in various formats. Following you can check so
 
 ## Useful Links
 
-* **EUROSTAT**
+* **EUROSTAT**<br>
 http://ec.europa.eu/eurostat/web/sdmx-web-services/about-eurostat-data
-* **ECB**
+* **ECB**<br>
 http://sdw-wsrest.ecb.europa.eu/documentation/index.jsp
-* **INEGI**
+* **INEGI**<br>
 http://www.inegi.org.mx/inegi/contenidos/servicios/sdmx/
-* **OECD**
+* **OECD**<br>
 http://stats.oecd.org/Sdmxws/sdmx.asmx
-* **IMF**
+* **IMF**<br>
 http://sdmxws.imf.org/Gateway2/Help.aspx
-* **ABS**
+* **ABS**<br>
 http://stat.abs.gov.au/sdmxws/sdmx.asmx
-* **ILO**
+* **ILO**<br>
 http://www.ilo.org/ilostat/content/conn/ILOSTATContentServer/path/Contribution%20Folders/statistics/web_pages/static_pages/technical_page/ilostat_appl/SDMX_User_Guide.pdf
