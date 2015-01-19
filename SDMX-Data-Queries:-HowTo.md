@@ -1,6 +1,7 @@
 1. _[Creating data constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#creating-data-constraints)_ <br>
 2. _[Special keys](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#special-keys)_ <br>
 3. _[Adding time constraints](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#adding-time-constraints)_ <br>
+3. _[Useful Links](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo#useful-links)_ <br>
 
 
 ## Creating data constraints
