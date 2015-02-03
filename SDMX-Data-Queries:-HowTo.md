@@ -69,7 +69,7 @@ http://www.inegi.org.mx/inegi/contenidos/servicios/sdmx/
 * **OECD**<br>
 http://stats.oecd.org/Sdmxws/sdmx.asmx
 * **IMF**<br>
-http://sdmxws.imf.org/Gateway2/Help.aspx
+http://sdmxws.imf.org/Gateway/Help.aspx
 * **ABS**<br>
 http://stat.abs.gov.au/sdmxws/sdmx.asmx
 * **ILO**<br>
