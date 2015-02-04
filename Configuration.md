@@ -27,8 +27,9 @@ You can modify the trace level, format and destination. Refer to the Java Util L
 If you have to use the connectors through a proxy, you can add the following entries to the configuration file:
 
 `#### Network configuration` <br>
-`http.proxy.name0 = yourProxyHostname:yourProxyPort` <br>
-`http.proxy.name0.urls = sdw-ws.ecb.europa.eu,stats.oecd.org,sdmx.istat.it,sdmxws.imf.org,ec.europa.eu,www.ilo.org,sdw-wsrest.ecb.europa.eu` <br>
+`http.proxy.default = yourProxyHostDefault:yourProxyPortDefault` <br>
+`http.proxy.name0 = yourProxyHostname0:yourProxyPort0` <br>
+`http.proxy.name0.urls = sdw-wsrest.ecb.europa.eu,stats.oecd.org, ... ` <br>
 
 If needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name1**, **http.proxy.name1.urls**, etc.
 
