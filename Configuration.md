@@ -33,7 +33,7 @@ If you have to use the connectors through a proxy, you can add the following ent
 
 If needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name1**, **http.proxy.name1.urls**, etc.
 
-If your proxy needs authentication (we only support kerberos and basic type), you can specify it by the following entries:
+If your proxy needs **authentication** (we only support kerberos and basic type), you can specify it by the following entries:
 
 **KERBEROS**
 
