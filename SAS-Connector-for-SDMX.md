@@ -12,9 +12,13 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 ### How to install it
 
-1. The SDMX Java library needs to be added to the CLASSPATH that is configured in SAS. This can be either achieved by modifying the system CLASSPATH or by changing the SAS configuration. Some more info can be found in the [SAS Documentation](http://support.sas.com/documentation/cdl/en/lrcon/65287/HTML/default/viewer.htm#n0swy2q7eouj2fn11g1o28q57v4u.htm)
+1. Download the SAS sources from the [SAS project directory](https://github.com/amattioc/SDMX/tree/master/SAS)
 
 2. The SDMX functions are standard SAS macros. They can be loaded manually every time you want to use them, or you can set up an autocall library.  Some more info can be found in the [SAS Documentation](http://support.sas.com/documentation/cdl/en/mcrolref/62978/HTML/default/viewer.htm#n1o5fkxq0gqdpcn1xs3ksdks69tf.htm) 
+
+3. Build the java library or download it from the [R package](https://github.com/amattioc/SDMX/tree/master/RJSDMX/inst/java)
+
+4. The SDMX Java library needs to be added to the CLASSPATH that is configured in SAS. This can be either achieved by modifying the system CLASSPATH or by changing the SAS configuration. Some more info can be found in the [SAS Documentation](http://support.sas.com/documentation/cdl/en/lrcon/65287/HTML/default/viewer.htm#n0swy2q7eouj2fn11g1o28q57v4u.htm)
 
 ***
 
