@@ -58,3 +58,9 @@ If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be in
 If you want to temporarily disable certificate check (this is useful for testing purposes, but **not advisable** in general), you can do it using the following property:
 
 `ssl.disable.cert.check = false`
+
+***
+
+The default language of the connectors is English. This means that, if names and descritpions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the following property to a valid locale:
+
+`sdmx.lang = it`
