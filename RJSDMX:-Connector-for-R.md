@@ -30,7 +30,7 @@ Package installation in R is a simple and standard task and it can be done in se
 The latest package level can also be installed directly from the github repository, by means of the **devtools** package.
 
 `require(devtools)` <br>
-`install_github(repo = "SDMX", username = "amattioc", subdir = "RJSDMX")`
+`install_github(repo = "amattioc/SDMX", subdir = "RJSDMX")`
 
 > NOTE:
 >
