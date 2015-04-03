@@ -62,6 +62,7 @@ The time constraints can be added in various formats. Following you can check so
 * **sdmx-twg on github**<br>
 https://github.com/sdmx-twg/sdmx-rest/wiki
 https://github.com/sdmx-twg/sdmx-rest/wiki/Data-queries
+https://github.com/sdmx-twg/sdmx-rest/wiki/Where-is-it-used
 * **EUROSTAT**<br>
 http://ec.europa.eu/eurostat/web/sdmx-web-services/about-eurostat-data
 * **ECB**<br>
