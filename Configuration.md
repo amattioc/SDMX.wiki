@@ -50,6 +50,11 @@ If your proxy needs **authentication** (we only support kerberos and basic type)
 > NOTE about basic authentication:  <br>
 > It is not advisable to leave the password in a plain text file. For this reason, if basic auth is configured, but user and password fields are not filled, the connector will interactively ask for proxy credentials at startup.
 
+## Language
+The default language of the connectors is English. This means that, if names and descritpions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
+
+`sdmx.lang = it`
+
 ## Other settings
 If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be instructed for using a keystore where the provider certificates have been loaded. In this case you can use the following configuration property:
 
@@ -59,8 +64,4 @@ If you want to temporarily disable certificate check (this is useful for testing
 
 `ssl.disable.cert.check = false`
 
-***
 
-The default language of the connectors is English. This means that, if names and descritpions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
-
-`sdmx.lang = it`
