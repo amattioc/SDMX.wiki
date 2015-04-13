@@ -1,6 +1,6 @@
 1. _[Configuration file behaviour](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-behaviour)_ <br>
 2. _[Configuration file location](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-location)_ <br>
-3. _[Configuring log and trace](https://github.com/amattioc/SDMX/wiki/Configuration#configuring-log-and-trace)_ <br>
+3. _[Configuring logs](https://github.com/amattioc/SDMX/wiki/Configuration#configuring-logs)_ <br>
 4. _[Network settings](https://github.com/amattioc/SDMX/wiki/Configuration#network-settings)_ <br>
 5. _[Language](https://github.com/amattioc/SDMX/wiki/Configuration#language)_ <br>
 6. _[Other settings](https://github.com/amattioc/SDMX/wiki/Configuration#other-settings)_ <br>
@@ -13,7 +13,7 @@ The connector reads the configuration just once, when the java library is first 
 ## Configuration file location
 The connector looks for the configuration file in the current directory first and, if the file is not found, it tries to read the **SDMX_CONF** environment variable. If this variable is not set or the file is not found again, a default configuration is applied (default configuration should fit most environments, anyway). 
 
-## Configuring log and trace
+## Configuring logs
 The tracing level is set, by default, to **INFO** and writes to stdout. To modify it you can change some of the following parameters:
 
 `SDMX.level = FINER` <br>
