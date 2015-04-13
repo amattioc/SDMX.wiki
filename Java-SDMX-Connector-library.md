@@ -33,3 +33,7 @@ Examples for the last use case:
 
 ` java -classpath SDMX.jar it.bancaditalia.oss.sdmx.helper.SDMXHelper`
 
+The last line will open the SDMX Helper tool, a nice GUI that helps browsing the provider contents and builds sdmx queries.
+
+
+
