@@ -3,6 +3,7 @@
 3. _[Configuring log and trace](https://github.com/amattioc/SDMX/wiki/Configuration#configuring-log-and-trace)_ <br>
 4. _[Network settings](https://github.com/amattioc/SDMX/wiki/Configuration#network-settings)_ <br>
 5. _[Other settings](https://github.com/amattioc/SDMX/wiki/Configuration#other-settings)_ <br>
+5. _[Language](https://github.com/amattioc/SDMX/wiki/Configuration#language)_ <br>
 
 ## Configuration file behaviour
 The configuration of the java library has impacts on the behaviour of all the connectors and can be modified by means of the [configuration.properties](https://github.com/amattioc/SDMX/blob/master/JAVA/configuration.properties) file.
