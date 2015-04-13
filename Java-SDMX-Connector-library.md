@@ -35,5 +35,5 @@ Examples for the last use case:
 
 The last line will open the SDMX Helper tool, a nice GUI that helps browsing the provider contents and builds sdmx queries.
 
-
+![SDMX Helper](https://github.com/amattioc/SDMX/blob/master/docs/resources/helper.png)
 
