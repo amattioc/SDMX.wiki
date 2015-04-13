@@ -67,6 +67,9 @@ https://github.com/sdmx-twg/sdmx-rest/wiki/Where-is-it-used<br>
 http://ec.europa.eu/eurostat/web/sdmx-web-services/about-eurostat-data
 * **ECB**<br>
 http://sdw-wsrest.ecb.europa.eu/documentation/index.jsp
+* **ISTAT**<br>
+http://sdmx.istat.it/SDMXWS/rest/help<br>
+Note that this endpoint needs registration for being accessed: http://sdmx.istat.it/registr_ut_sep/
 * **INEGI**<br>
 http://www.inegi.org.mx/inegi/contenidos/servicios/sdmx/
 * **OECD**<br>
