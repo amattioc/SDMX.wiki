@@ -52,7 +52,7 @@ If your proxy needs **authentication** (we only support kerberos and basic type)
 > It is not advisable to leave the password in a plain text file. For this reason, if basic auth is configured, but user and password fields are not filled, the connector will interactively ask for proxy credentials at startup.
 
 ## Language
-The default language of the connectors is English. This means that, if names and descritpions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
+The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
 
 `sdmx.lang = it`
 
