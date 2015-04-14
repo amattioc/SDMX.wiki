@@ -83,6 +83,7 @@ Finally, let's **get some data** (I guess this is what you really want...)
 **multiple time series, all currencies, freq = A or M (monthly)**  <br>
 `tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
 
+The **Reference Manual** for the latest CRAN version can be found [HERE](http://cran.r-project.org/web/packages/RJSDMX/RJSDMX.pdf)
 
 > NOTE about the package configuration:
 >
