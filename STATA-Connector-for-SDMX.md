@@ -45,4 +45,4 @@ Get data (and, optionally, metadata):
 `getTimeSeries ECB EXR.A.USD+GBP.EUR.SP00.A "" "" 1`
 
 **same as above, get metadata only and clear the current dataset**  <br>
-`getTimeSeries ECB EXR.A.USD+GBP.EUR.SP00.A "" "" 1 1`
+`getTimeSeries ECB EXR.A.USD+GBP.EUR.SP00.A "" "" 2 1`
