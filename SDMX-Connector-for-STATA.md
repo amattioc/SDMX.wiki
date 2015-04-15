@@ -23,11 +23,11 @@ If you need more information about the STATA and JAVA integration, you can refer
 ***
 
 # How to use it
-## Calling the graphical **SDMX helper**:
+## Calling the graphical SDMX helper
 
 `sdmxHelp`
 
-## Get data (and, optionally, metadata):
+## Get data and metadata
 
 **single time series, freq=A, CURRENCY=USD**  <br>
 `getTimeSeries ECB EXR.A.USD.EUR.SP00.A`
