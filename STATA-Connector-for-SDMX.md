@@ -25,7 +25,7 @@ If you need more information about the STATA and JAVA integration, you can refer
 ### How to use it
 Calling the graphical **SDMX helper**:
 
-`sdmxhelp`
+`sdmxHelp`
 
 Get data (and, optionally, metadata):
 
