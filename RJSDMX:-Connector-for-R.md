@@ -72,6 +72,9 @@ As an alternative, we can explore all the metadata of interest with the graphica
 
 `sdmxHelp()`
 
+> On OsX, due to a limitation of the R and JAVA integration, the helper has to be created with an external JVM. The command is:
+`sdmxHelp(internalJVM=F)`
+
 Finally, let's **get some data** (I guess this is what you really want...)
 
 **single time series, freq=A, CURRENCY=USD**  <br>
