@@ -21,7 +21,7 @@ The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/
 4. To build and install the java library for STATA (this will include the STATA specific classes and copy the file in the STATA project **jar** subdirectory):<br>
 `ant STATA`
 
-> The **STATA** task needs an extra java library (**stata-sfi.jar**) that is provided in the STATA installation. It is usually located in *<your_stata_dir>/ado/base/jar*<br>
+> The **STATA** task needs an extra java library (**stata-sfi.jar**) that is provided in the STATA installation. It is usually located in *[your_stata_dir]/ado/base/jar*. This jar has to be put in the **CLASSPATH** for the task to run successfully.<br>
 
 > Note that it is also possible to build the project just using the JDK **javac** and **jar** standard commands. Refer to the JDK documentation for how to use them.
 
