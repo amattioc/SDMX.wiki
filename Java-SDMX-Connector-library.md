@@ -13,12 +13,17 @@ The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/
 2. To compile the code, type:<br>
 `ant SDMX`
 
-2. To build and install the java library, type:<br>
+3. To build and install the java library, type:<br>
 `ant dist`
 
 This will also copy the generated jar file in the **dist** subdir and in the correct library directories of each connector.
 
-Note that it is also possible to build the project just using the JDK **javac** and **jar** standard commands. Refer to the JDK documentation for how to use them.
+. To build and install the java library for STATA (this will include the STATA specific classes and copy the file in the STATA project **jar** subdirectory):<br>
+`ant STATA`
+
+> The **STATA** task needs an extra java library that is provided in the STATA installation. 
+
+> Note that it is also possible to build the project just using the JDK **javac** and **jar** standard commands. Refer to the JDK documentation for how to use them.
 
 ### How to use it
 The java library can be used:
