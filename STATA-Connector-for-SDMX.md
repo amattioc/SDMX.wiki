@@ -1,0 +1,46 @@
+The STATA Connector for SDMX. 
+
+***
+
+### How to build it
+The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library#how-to-build-it-for-STATA)
+
+> NOTE: building the java library is not strictly necessary. A jar file, ready to be used in STATA, can be retrieved from the [jar directory](https://github.com/amattioc/SDMX/tree/master/STATA/jar)
+***
+
+### How to install it
+
+1. Download the ado files from the [STATA project directory](https://github.com/amattioc/SDMX/tree/master/STATA)
+
+2. The ado files are such that, if located in a standard **adopath**, they are immediately available to the user. For checking the configured adopath you can use the STATA command `sysdir`.
+
+3. Build the java library or download it from the [STATA dir](https://github.com/amattioc/SDMX/tree/master/STATA/jar)
+
+4. The SDMX Java library needs to be added to the STATA CLASSPATH. This can be achieved by copying it in a **jar** subdirectory of the same **adopath** directory that is used for the **ado files**. (Note that the STATA project directory structure is such that it can be copied as is in a STATA adopath).
+
+***
+
+### How to use it
+Calling the graphical **SDMX helper**:
+
+`sdmxhelp`
+
+Get data (and, optionally, metadata):
+
+**single time series, freq=A, CURRENCY=USD**  <br>
+`getTimeSeries ECB EXR.A.USD.EUR.SP00.A`
+  
+**multiple time series, FREQUENCY=A (annual), all currencies**  <br>
+`getTimeSeries ECB EXR.A..EUR.SP00.A`
+
+**same as above, force current dataset clearing**  <br>
+`getTimeSeries ECB EXR.A..EUR.SP00.A "" "" 0 1`
+
+**multiple time series, FREQUENCY=A (annual), all currencies, from year 2000 to 2010**  <br>
+`getTimeSeries ECB EXR.A..EUR.SP00.A 2000 2010`
+
+**get data and metadata, FREQUENCY=A (annual), GBP and USD currencies**  <br>
+`getTimeSeries ECB EXR.A.USD+GBP.EUR.SP00.A "" "" 1`
+
+**same as above, get metadata only and clear the current dataset**  <br>
+`getTimeSeries ECB EXR.A.USD+GBP.EUR.SP00.A "" "" 1 1`
