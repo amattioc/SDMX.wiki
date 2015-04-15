@@ -3,7 +3,7 @@ The STATA Connector for SDMX.
 ***
 
 ### How to build it
-The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/Java-SDMX-Connector-library#how-to-build-it)
+The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA#how-to-build-it)
 
 > NOTE: building the java library is not strictly necessary. A jar file, ready to be used in STATA, can be retrieved from the STATA specific [jar directory](https://github.com/amattioc/SDMX/tree/master/STATA/jar)
 ***
