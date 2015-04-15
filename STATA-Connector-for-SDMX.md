@@ -35,8 +35,8 @@ Get data (and, optionally, metadata):
 **multiple time series, FREQUENCY=A (annual), all currencies**  <br>
 `getTimeSeries ECB EXR.A..EUR.SP00.A`
 
-**same as above, force current dataset clearing**  <br>
-`getTimeSeries ECB EXR.A..EUR.SP00.A "" "" 0 1`
+**same as above, include metadata and force current dataset clearing**  <br>
+`getTimeSeries ECB EXR.A..EUR.SP00.A "" "" 1 1`
 
 **multiple time series, FREQUENCY=A (annual), all currencies, from year 2000 to 2010**  <br>
 `getTimeSeries ECB EXR.A..EUR.SP00.A 2000 2010`
