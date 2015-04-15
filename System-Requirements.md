@@ -14,4 +14,4 @@ The Connector for MATLAB has been tested on version **R2013A**
 The Connector for SAS has been tested on version **9.3**
 
 ## STATA
-The Connector for STATAhas been tested on version **13**
+The Connector for STATA has been tested on version **13**
