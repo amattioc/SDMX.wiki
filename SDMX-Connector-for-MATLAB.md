@@ -13,7 +13,7 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 ## How to install it
 
-1. Download the m-files from the [MATLAB project directory](https://github.com/amattioc/SDMX/tree/master/MATLAB)
+1. Clone the repository or download a the full project in [zip format](https://github.com/amattioc/SDMX/archive/master.zip) and unpack it. Get the m-files from the **project MATLAB directory**.
 
 2. Add the m-files to the **MATLAB search  path**. This task can be accomplished in different ways. You can refer to the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html) for the most suitable way.
 
