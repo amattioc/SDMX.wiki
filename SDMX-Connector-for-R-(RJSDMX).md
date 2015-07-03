@@ -40,6 +40,8 @@ unset the **JAVA_HOME** environment variable before loading **rJava** or attempt
 >`if (Sys.getenv("JAVA_HOME")!="") Sys.setenv(JAVA_HOME="")`
 >
 
+If necessary, override the default configuration by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour). **This is particularly necessary if you want to run the connector in an environment that connects to the internet by means of a [proxy](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).**
+
 ***
 
 ### How to use it
