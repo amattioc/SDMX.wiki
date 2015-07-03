@@ -10,7 +10,7 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 ## How to install it
 
-1. Download the ado files from the [STATA project directory](https://github.com/amattioc/SDMX/tree/master/STATA)
+1. Clone the repository or download a the full project in [zip format](https://github.com/amattioc/SDMX/archive/master.zip) and unpack it. Get the ado files from the **project STATA directory**.
 
 2. The ado files are such that, if located in a standard **[adopath](http://www.stata.com/help.cgi?adopath)**, they are immediately available to the user. For checking the configured adopath you can use the STATA command `sysdir`.
 
