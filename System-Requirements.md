@@ -15,3 +15,6 @@ The Connector for SAS has been tested on version **9.3**
 
 ## STATA
 The Connector for STATA has been tested on version **13**
+
+## EXCEL
+The Connector for EXCELhas been developed and tested on version **2010**
