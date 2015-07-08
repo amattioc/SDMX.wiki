@@ -62,12 +62,14 @@ If you want to temporarily disable certificate check (this is useful for testing
 
 ## Other settings
 
-* Language
+* **Language**
+
 The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
 
 `sdmx.lang = it`
 
-* Observations ordering in Excel
+* **Observations ordering in Excel**
+
 The default order for the observations is by increasing time. If you want to change it you can use the **reverse.dump** key:
 
 `reverse.dump = true`
