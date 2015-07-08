@@ -31,10 +31,10 @@ Once the macro is called, it will look for the needed parameters in the active w
 
 * cell **A1**: the name of the provider
 
-* cell **A2**: the time series id
+* cell **B1**: the time series id
 
-* cell **A3**: the start time (optional)
+* cell **C1**: the start time (optional)
 
-* cell **A4**: the end time (optional)
+* cell **D1**: the end time (optional)
 
 ![My image](https://github.com/amattioc/SDMX/blob/master/docs/resources/excelsdmx.png)
