@@ -37,3 +37,4 @@ Once the macro is called, it will look for the parameters in the active workshee
 
 * **A4**: the end time (optional)
 
+![My image](https://github.com/amattioc/SDMX/blob/master/docs/resources/excelsdmx.png)
