@@ -2,7 +2,7 @@
 2. _[Configuration file location](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-location)_ <br>
 3. _[Configuring logs](https://github.com/amattioc/SDMX/wiki/Configuration#configuring-logs)_ <br>
 4. _[Network settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings)_ <br>
-6. _[Other settings](https://github.com/amattioc/SDMX/wiki/Configuration#other-settings)_ <br>
+6. _[Other settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#other-settings)_ <br>
 
 ## Configuration file behaviour
 The configuration of the java library has impacts on the behaviour of all the connectors and can be modified by means of the [configuration.properties](https://github.com/amattioc/SDMX/blob/master/JAVA/configuration.properties) file.
