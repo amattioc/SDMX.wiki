@@ -24,3 +24,5 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 * **SDMX_JAVA** the pointer to the java executable you want to use (not necessary if you have a system configured one)
 
+> NOTE: the macro can be made available to users in many different ways. The vba code can even be used to create an excel add-in that, once installed and activated, makes the macro available in every excel worksheet. Anyway these arguments will not be covered by this wiki.
+
