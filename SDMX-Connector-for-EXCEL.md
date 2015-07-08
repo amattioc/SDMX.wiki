@@ -26,3 +26,14 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 > NOTE: the macro can be made available to users in many different ways. The vba code can even be used to create an excel add-in that, once installed and activated, makes the macro available in every excel worksheet. Anyway these arguments will not be covered by this wiki.
 
+### How to use it
+Once the macro is called, it will look for the parameters in the active worksheet:
+
+* **A1**: the name of the provider
+
+* **A2**: the time series id
+
+* **A3**: the start time (optional)
+
+* **A4**: the end time (optional)
+
