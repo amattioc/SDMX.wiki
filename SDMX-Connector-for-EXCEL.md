@@ -38,3 +38,5 @@ Once the macro is called, it will look for the needed parameters in the active w
 * cell **D1**: the end time (optional)
 
 ![My image](https://github.com/amattioc/SDMX/blob/master/docs/resources/excelsdmx.png)
+
+> NOTE: to change the default observation order you can use the appropriate [configuration key](https://github.com/amattioc/SDMX/wiki/System-Configuration#observations-ordering-in-excel)
