@@ -2,6 +2,7 @@
 2. _[Configuration file location](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-location)_ <br>
 3. _[Configuring logs](https://github.com/amattioc/SDMX/wiki/Configuration#configuring-logs)_ <br>
 4. _[Network settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings)_ <br>
+5. _[Provider settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#provider-settings)_ <br>
 6. _[Other settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#other-settings)_ <br>
 
 ## Configuration file behaviour
@@ -59,6 +60,21 @@ If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be in
 If you want to temporarily disable certificate check (this is useful for testing purposes, but **not advisable** in general), you can do it using the following property:
 
 `ssl.disable.cert.check = false`
+
+## Provider settings
+
+Sdmx Connectors is able, out of the box, to retrieve data from various data providers. Appropriate and well tested defaults are used for these builtin providers. However, should you ever need to overwrite these defaults, you can do so via properties. These properties are:
+
+- `providers.PROVIDER_ID.name`, i.e. the name identifying the provider
+- `providers.PROVIDER_ID.endpoint`, i.e. the URL that acts as entry point for the web service to be contacted
+- `providers.PROVIDER_ID.needsCredentials`, i.e. whether authentication is needed
+- `providers.PROVIDER_ID.needsURLEncoding`, i.e. whether it is necessary to percent-encode the URL
+- `providers.PROVIDER_ID.supportsCompression`, i.e. whether the provider can compress the data to be returned, using gzip
+- `providers.PROVIDER_ID.description`, i.e. a human-friendly description of the provider, such as a full name instead of an acronym
+
+Please be sure to replace PROVIDER_ID with the id of the provider you wish to change (e.g. ECB, ISTAT, OECD, etc.). For example, in order to turn compression off for the ECB web service:
+
+`providers.ECB.supportsCompression = false`
 
 ## Other settings
 
