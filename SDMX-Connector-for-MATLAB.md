@@ -65,3 +65,7 @@ Finally, let's **get some data** (I guess this is what you really want...)
 `result = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
 <br><br>
 > NOTE: data calls will return a **cell array** of **timeseries** classes.  The time series metadata is stored in the **UserData** slot (the dimensions) and in the **DataInfo.UserData** slot (the attributes)
+
+If you prefer to work with a MATLAB **table** you can use the **sdmxtable** function to convert the series list. This is supported only in MATLAB 2013B and higher versions (when the tables were introduced).
+<br><br>
+`tstable = sdmxtable(result , true) `
