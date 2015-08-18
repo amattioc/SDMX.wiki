@@ -25,14 +25,12 @@ The tracing level is set, by default, to **INFO** and writes to stdout. To modif
 
 You can modify the trace level, format and destination. Refer to the Java Util Logging documentation for details.
 ## Network settings
-If you have to use the connectors through a proxy, you can add the following entries to the configuration file:
-
+If you have to use the connectors through a proxy, you can instruct the conncectors about it. If you have just a proxy in your environment, the **http.proxy.default** key should fit all your needs. However, if needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name0**, **http.proxy.name0.urls**, **http.proxy.name1**, **http.proxy.name1.urls**, etc.
+<br><br>
 `#### Network configuration` <br>
 `http.proxy.default = yourProxyHostDefault:yourProxyPortDefault` <br>
 `http.proxy.name0 = yourProxyHostname0:yourProxyPort0` <br>
 `http.proxy.name0.urls = sdw-wsrest.ecb.europa.eu,stats.oecd.org, ... ` <br>
-
-If needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name1**, **http.proxy.name1.urls**, etc.
 
 If your proxy needs **authentication** (we only support kerberos and basic type), you can specify it by the following entries:
 
