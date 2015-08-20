@@ -25,11 +25,19 @@ The only part of the connector that needs to be built is the Java library. Instr
 ***
 
 ### How to use it
-Calling the graphical **SDMX helper**:
+Calling the graphical SDMX helper: **sdmxHelp** command. Just type:
 
 `%sdmxhelp;`
 
-Get data (and, optionally, metadata):
+Get data and metadata: **gettimeseries** command. This command can take the following parameters:
+<br><br>
+*provider*: the name of the data provider (mandatory)<br>
+*tskey*: the time series query (mandatory)<br>
+*start*: the start time of the data to be retrieved (optional)<br>
+*end*: the end time of the data to be retrieved (optional)<br>
+*metadata*: **0**: data only, **1**: data and metadata (optional)<br>
+<br>
+Examples:
 
 **single time series, freq=A, CURRENCY=USD**  <br>
 `%gettimeseries(provider="ECB", tsKey="EXR.A.USD.EUR.SP00.A"); `
