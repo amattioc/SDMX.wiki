@@ -7,7 +7,7 @@ The connector has been built and tested for Excel 2010. In order to use it with 
 ### How to build it
 The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA#how-to-build-it)
 
-> NOTE: building the java library is not strictly necessary. A jar file, ready to be used, can be retrieved from the R project **inst/java** subdirectory
+> NOTE: building the java library is not strictly necessary. A jar file, ready to be used, can be retrieved from the project **lib** subdirectory
 ***
 
 ### How to install it
