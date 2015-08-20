@@ -26,11 +26,20 @@ If you need more information about the STATA and JAVA integration, you can refer
 
 ## How to use it
 
-Calling the graphical SDMX helper: ***sdmxHelp** command. Just type:
+Calling the graphical SDMX helper: **sdmxHelp** command. Just type:
 
 `sdmxHelp`
 
-Get data and metadata
+Get data and metadata: **getTimeSeries** command. This command can take the following parameters:
+<br><br>
+*provider*: the name of the data provider (mandatory)<br>
+*query*: the time series query (mandatory)<br>
+*startPeriod*: the start time of the data to be retrieved (optional)<br>
+*endPeriod*: the end time of the data to be retrieved (optional)<br>
+*metadata*: **0**: data only, **1**: data and metadata, **2** metadata only (optional)<br>
+*clearData*: set this to true to force a clean-up of the current dataset (optional)<br>
+<br>
+Examples:
 
 **single time series, freq=A, CURRENCY=USD**  <br>
 `getTimeSeries ECB EXR.A.USD.EUR.SP00.A`
