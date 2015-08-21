@@ -7,19 +7,17 @@ All the instructions that follow refer to linux, but they can be easily adapted 
 ## How to build it
 The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA#how-to-build-it)
 
-> NOTE: building the java library is not strictly necessary. A jar file, ready to be used, can be retrieved from the project **lib** subdirectory
+> NOTE: building the java library is not strictly necessary. A jar file, ready to be used, can be found in the release **lib** subdirectory
 
 ***
 
 ## How to install it
 
-1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the m-files from the **project MATLAB directory**.
+1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the m-files from the **MATLAB directory**.
 
 2. Add the m-files to the **MATLAB search  path**. This task can be accomplished in different ways. You can refer to the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html) for the most suitable way.
 
-3. Build the java library or get it from the R project **inst subdirectory**
-
-4. Add the Java library to the MATLAB **static classpath**. The steps are described in the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065)
+3. Add the Java library (SDMX.jar) to the MATLAB **static classpath**. The steps are described in the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065)
 
 > NOTE: Adding the Java library to the **dynamic classpath** does not always work, due to classloading problems.
 
