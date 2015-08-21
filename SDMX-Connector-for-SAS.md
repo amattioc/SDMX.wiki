@@ -12,7 +12,7 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 ### How to install it
 
-1.Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the SAS files from the **project SAS directory**.
+1.Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the SAS files from the **SAS directory**.
 
 2. The SDMX functions are standard SAS macros. They can be loaded manually every time you want to use them, or you can set up an autocall library.  Some more info can be found in the [SAS Documentation](http://support.sas.com/documentation/cdl/en/mcrolref/62978/HTML/default/viewer.htm#n1o5fkxq0gqdpcn1xs3ksdks69tf.htm) 
 
