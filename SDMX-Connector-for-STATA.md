@@ -5,7 +5,7 @@ The STATA Connector for SDMX.
 ## How to build it
 The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA#how-to-build-it)
 
-> NOTE: building the java library is not strictly necessary. A jar file, ready to be used in STATA, can be retrieved from the STATA project **jar** subdirectory
+> NOTE: building the java library is not strictly necessary. A jar file, ready to be used in STATA, can be found in the release **jar** subdirectory
 ***
 
 ## How to install it
@@ -14,11 +14,9 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 2. The ado files are such that, if located in a standard **[adopath](http://www.stata.com/help.cgi?adopath)**, they are immediately available to the user. For checking the configured adopath you can use the STATA command `sysdir`.
 
-3. Build the java library or get it from the **jar subdirectory**
+3. The SDMX Java library (SDMX.jar) needs to be added to the STATA CLASSPATH. This can be achieved by copying it in a **jar** subdirectory of the same **adopath** directory that is used for the **ado files**. (Note that the STATA release directory structure is such that it can be copied as is in a STATA adopath and everything should be fine).
 
-4. The SDMX Java library needs to be added to the STATA CLASSPATH. This can be achieved by copying it in a **jar** subdirectory of the same **adopath** directory that is used for the **ado files**. (Note that the STATA release directory structure is such that it can be copied as is in a STATA adopath and everything should be fine).
-
-5. If necessary, override the default configuration by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour). **This is particularly necessary if you want to run the connector in an environment that connects to the internet by means of a [proxy](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).**
+4. If necessary, override the default configuration by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour). **This is particularly necessary if you want to run the connector in an environment that connects to the internet by means of a [proxy](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).**
 
 If you need more information about the STATA and JAVA integration, you can refer to the STATA documentation about the [JAVA plugins](http://www.stata.com/stata13/java-plugins/) and [javacall](http://www.stata.com/manuals13/pjava.pdf)
 
