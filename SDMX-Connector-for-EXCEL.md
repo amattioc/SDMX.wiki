@@ -7,12 +7,12 @@ The connector has been built and tested for Excel 2010. In order to use it with 
 ### How to build it
 The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA#how-to-build-it)
 
-> NOTE: building the java library is not strictly necessary. A jar file, ready to be used, can be retrieved from the project **lib** subdirectory
+> NOTE: building the java library is not strictly necessary. A jar file, ready to be used, can be found in the release **lib** subdirectory
 ***
 
 ### How to install it
 
-1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the vba module files from the **project EXCEL directory**.
+1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the vba module files from the **EXCEL directory**.
 
 2. Import the SDMX module in the worksheet where you want the macro to be available. This can be achieved by importing the _getTimeSeries.bas_ file in the **Excel Visual Basic Editor** (available in the **Excel Developer tab**).
 
