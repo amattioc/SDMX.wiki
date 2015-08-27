@@ -81,3 +81,5 @@ http://sdmxws.imf.org/Gateway/Help.aspx
 http://stat.abs.gov.au/sdmxws/sdmx.asmx
 * **ILO**<br>
 http://www.ilo.org/ilostat/content/conn/ILOSTATContentServer/path/Contribution%20Folders/statistics/web_pages/static_pages/technical_page/ilostat_appl/SDMX_User_Guide.pdf
+* **INSEE**<br>
+http://www.bdm.insee.fr/bdm2/statique?page=sdmx
