@@ -13,13 +13,27 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 ## How to install it
 
-1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the m-files from the **MATLAB directory**.
+If you use MATLAB 2015A or higher, you can install it as a **custom toolbox**. For earlier versions you'll have to follow the manual installation steps.
 
-2. Add the m-files to the **MATLAB search  path**. This task can be accomplished in different ways. You can refer to the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html) for the most suitable way.
+### Custom Toolbox Installation (only for MATLAB >= R2015A)
 
-3. Add the Java library (SDMX.jar) to the MATLAB **static classpath**. The steps are described in the [MATLAB online help](http://www.mathworks.it/it/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065)
+1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
 
-> NOTE: Adding the Java library to the **dynamic classpath** does not always work, due to classloading problems.
+2. From the MATLAB file explorer, double click the toolbox file
+
+3. Click install in the installation dialog.
+
+More information about custom toolboxes can be found in the [MATLAB help pages](http://it.mathworks.com/help/matlab/matlab_prog/create-and-share-custom-matlab-toolboxes.html)
+
+### Manual Installation (MATLAB < R2015A)
+
+1. Download the latest stable release of the tar.gz package (file name: **matlabsdmx.tar.gz**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
+
+2. Unzip/untar the bundle.
+
+3. Add the folder that you just unzipped to the **MATLAB search path**. This task can be accomplished in different ways. You can refer to the [MATLAB online help](http://it.mathworks.com/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html) for the most suitable one.
+
+___
 
 If necessary, override the default configuration by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour). **This is particularly necessary if you want to run the connector in an environment that connects to the internet by means of a [proxy](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).**
 
