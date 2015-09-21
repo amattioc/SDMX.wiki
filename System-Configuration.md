@@ -74,6 +74,10 @@ Please be sure to replace PROVIDER_ID with the id of the provider you wish to ch
 
 `providers.ECB.supportsCompression = false`
 
+> NOTE: this feature can be useful for adding new providers (only full SDMX 2.1) by configuration. For achieving this, the configuration key **external.providers** can be used. It has to contain a comma separated list of elements that correspond to the ids of the providers that you want to add. The remaining characteristics of the providers can be set using the previous configuration keys (note that **providers.PROVIDER_ID.endpoint** is mandatory) . E.g.: <br><br>
+`external.providers = TEST` <br>
+`providers.TEST.endpoint= http://example.provider`
+
 ## Other settings
 
 ### Language
