@@ -1,4 +1,4 @@
-1. _[Configuration file behaviour](https://github.com/amattioc/SDMX/wiki/Configuration#configuration-file-behaviour)_ <br>
+1. _[Configuration file behaviour](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour)_ <br>
 2. _[Configuration file location](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-location)_ <br>
 3. _[Configuring logs](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuring-logs)_ <br>
 4. _[Network settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings)_ <br>
