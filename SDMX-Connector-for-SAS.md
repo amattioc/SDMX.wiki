@@ -46,4 +46,4 @@ Examples:
 **get data and metadata**  <br>
 `%gettimeseries(provider="ECB", tsKey="EXR.A.*.EUR.SP00.A", metadata=1); ` 
 
-> NOTE: data results will be stored to a **sdmxdata** dataset. If enabled, metadata results will be stored to **sdmxmetadata**
+> NOTE: data results will be stored to a **sdmxdata** dataset. If enabled, metadata results will be stored to **sdmxmetadata** (for the time series level dimensions and attributes) and **sdmxobservationsmetadata** (for the observation level attributes). 
