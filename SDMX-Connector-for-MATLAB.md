@@ -1,4 +1,4 @@
-**MatSDMX** is the MATLAB Connector for SDMX. 
+**MatSDMX** is the SDMX Connector for MATLAB. 
 
 All the instructions that follow refer to linux, but they can be easily adapted to Windows installations.
 
