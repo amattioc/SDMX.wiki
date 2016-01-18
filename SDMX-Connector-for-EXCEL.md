@@ -1,5 +1,3 @@
-The Excel Connector for SDMX. 
-
 The connector has been built and tested for Excel 2010. In order to use it with different versions of Excel some changes and adaptations are probably required.
 
 ***
