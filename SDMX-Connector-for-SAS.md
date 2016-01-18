@@ -1,5 +1,3 @@
-The SAS Connector for SDMX. 
-
 All the instructions that follow refer to linux, but they can be easily adapted to Windows installations.
 
 ***
