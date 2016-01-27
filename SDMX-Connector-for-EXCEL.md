@@ -37,4 +37,8 @@ Once the macro is called, it will look for the needed parameters in the active w
 
 ![My image](https://github.com/amattioc/SDMX/blob/master/docs/resources/excelsdmx.png)
 
-> NOTE: to change the default observation order you can use the appropriate [configuration key](https://github.com/amattioc/SDMX/wiki/System-Configuration#observations-ordering-in-excel)
+> NOTE: to change the default observation order you can use the **reverse.dump** [configuration key](https://github.com/amattioc/SDMX/wiki/System-Configuration#observations-ordering-in-excel)
+
+The results can even be obtained in a tabular fashion by setting the **table.dump** [configuration key](https://github.com/amattioc/SDMX/wiki/System-Configuration#table-in-excel)
+
+![My image](https://github.com/amattioc/SDMX/blob/master/docs/resources/excelsdmxtable.png)
