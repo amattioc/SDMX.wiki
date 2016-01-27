@@ -86,8 +86,12 @@ The default language of the connectors is English. This means that, if names and
 
 `sdmx.lang = it`
 
-### Observations ordering in Excel
+### Excel specific properties
 
 The default order for the observations is by increasing time. If you want to change it you can use the **reverse.dump** key:
 
 `reverse.dump = true`
+
+The results can be obtained as a table by setting the **table.dump** key:
+
+`table.dump = true`
