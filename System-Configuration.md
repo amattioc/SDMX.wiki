@@ -49,7 +49,7 @@ If your proxy needs **authentication** (we only support kerberos and basic type)
 > NOTE about basic authentication:  <br>
 > It is not advisable to leave the password in a plain text file. For this reason, if basic auth is configured, but user and password fields are not filled, the connector will interactively ask for proxy credentials at startup.
 
-**HTTPS and certificates**
+###HTTPS and certificates
 
 If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be instructed for using a keystore where the provider certificates have been loaded. In this case you can use the following configuration property:
 
@@ -59,7 +59,7 @@ If you want to temporarily disable certificate check (this is useful for testing
 
 `ssl.disable.cert.check = false`
 
-**Timeouts**
+###Timeouts
 
 By default all network timeouts (read and connect) are set to 0 (that means no timeout). If you want to override the timeouts for all connectors you can use the **read.timeout** and **connect.timeout** properties. E.g.:
 
