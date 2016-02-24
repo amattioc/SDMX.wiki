@@ -59,6 +59,20 @@ If you want to temporarily disable certificate check (this is useful for testing
 
 `ssl.disable.cert.check = false`
 
+**Timeouts**
+
+By default all network timeouts (read and connect) are set to 0 (that means no timeout). If you want to override the timeouts for all connectors you can use the **read.timeout** and **connect.timeout** properties. E.g.:
+
+`# set 60 seconds` <br>
+`connect.timeout = 60000` <br>
+`read.timeout = 60000`
+
+You can also override the timeouts for one provider only using the **PROVIDER_ID_read.timeout** and **PROVIDER_ID_connect.timeout** properties. E.g.:
+
+`# set 60 seconds` <br>
+`ECB.connect.timeout = 60000` <br>
+`ECB.read.timeout = 60000`
+
 ## Provider settings
 
 Sdmx Connectors is able, out of the box, to retrieve data from various data providers. Appropriate and well tested defaults are used for these builtin providers. However, should you ever need to overwrite these defaults, you can do so via properties. These properties are:
@@ -85,6 +99,12 @@ Please be sure to replace PROVIDER_ID with the id of the provider you wish to ch
 The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
 
 `sdmx.lang = it`
+
+### Eurostat delayed response
+
+The Eurostat provider could, in case of large responses, return the results after a delay and in a specific URL location. The connector is able to handle this mechanism and, by default, it will poll the correct URL every **6 seconds** for **10 times**. If you want to change the maximum number of polling attempts, you can use the **late.response.retries** property. E.g.
+
+`late.response.retries = 20`
 
 ### Excel specific properties
 
