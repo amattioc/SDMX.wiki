@@ -5,7 +5,7 @@
 
 
 ## Creating data constraints
-A data query is a sequence of tokens that uniquely identify the resource in the SDMX provider. We'll refer to this sequence as the **SDMX identifier** of the resource. The identifier depends on the structure (DSD) of the dataflow that contains the resource.
+A data query is a sequence of tokens that uniquely identifies the resource in the SDMX provider. We'll refer to this sequence as the **SDMX identifier** of the resource. The identifier depends on the structure (DSD) of the dataflow that contains the resource.
 
 Let's use the **EXR** dataflow from ECB as an example. The [DSD](http://sdw-wsrest.ecb.europa.eu/service/datastructure/ECB/ECB_EXR1) for this dataflow declares 5 dimensions:
 
@@ -45,6 +45,15 @@ queries all available frequencies
 
 `EXR.A+M.USD.EUR.SP00.A` or `EXR.A|M.USD.EUR.SP00.A`
 queries Annual and Monthly frequencies
+
+## Multiple requests
+You can query multiple time series (also from different data flows) in a single request by means of the ';' separator. As an example the query
+
+`EXR.A.USD.EUR.SP00.A;EXR.A.GBP.EUR.SP00.A;EXR.M.USD.EUR.SP00.A`
+
+will return 3 time series.
+
+This method is less efficient, as it performs multiple separate requests, but it has the advantage to respect the request order in the output.
 
 ## Adding time constraints
 The time constraints can be added in various formats. Following you can check some of them.
