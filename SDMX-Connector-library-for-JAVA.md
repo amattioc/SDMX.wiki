@@ -11,7 +11,7 @@ The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/
 `ant clean`
 
 2. To compile the code, type:<br>
-`ant SDMX`
+`ant compile`
 
 3. To build and install the java library, type:<br>
 `ant dist`
