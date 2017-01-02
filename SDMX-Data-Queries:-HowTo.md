@@ -94,3 +94,5 @@ http://www.ilo.org/ilostat/content/conn/ILOSTATContentServer/path/Contribution%2
 http://www.bdm.insee.fr/bdm2/statique?page=sdmx
 * **UIS**<br>
 https://apiportal.uis.unesco.org
+* **WITS**<br>
+http://wits.worldbank.org/witsapiintro.aspx?lang=en
