@@ -106,6 +106,12 @@ The Eurostat provider could, in case of large responses, return the results afte
 
 `late.response.retries = 20`
 
+### UIS API KEY
+
+The UIS provider requires an API key to be set in the query. This key will be interactively asked by the connector the first time the provider is queries but, in case you want to avoid this interactive exchange, yuo can set the following property in the configuration file.
+
+`uis.api.key = <your key>`
+
 ### Excel specific properties
 
 The default order for the observations is by increasing time. If you want to change it you can use the **reverse.dump** key:
