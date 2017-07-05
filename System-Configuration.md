@@ -49,7 +49,7 @@ If your proxy needs **authentication** (we only support kerberos and basic type)
 > NOTE about basic authentication:  <br>
 > It is not advisable to leave the password in a plain text file. For this reason, if basic auth is configured, but user and password fields are not filled, the connector will interactively ask for proxy credentials at startup.
 
-###HTTPS and certificates
+### HTTPS and certificates
 
 If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be instructed for using a keystore where the provider certificates have been loaded. In this case you can use the following configuration property:
 
@@ -59,7 +59,7 @@ If you want to temporarily disable certificate check (this is useful for testing
 
 `ssl.disable.cert.check = false`
 
-###Timeouts
+### Timeouts
 
 By default all network timeouts (read and connect) are set to 0 (that means no timeout). If you want to override the timeouts for all connectors you can use the **read.timeout** and **connect.timeout** properties. E.g.:
 
@@ -82,6 +82,9 @@ Sdmx Connectors is able, out of the box, to retrieve data from various data prov
 - `providers.PROVIDER_ID.needsCredentials`, i.e. whether authentication is needed
 - `providers.PROVIDER_ID.needsURLEncoding`, i.e. whether it is necessary to percent-encode the URL
 - `providers.PROVIDER_ID.supportsCompression`, i.e. whether the provider can compress the data to be returned, using gzip
+- `providers.PROVIDER_ID.read.timeout`, i.e. set the read timeout for this provider
+- `providers.PROVIDER_ID.connect.timeout`, i.e. set the connecttimeout for this provider
+- `providers.PROVIDER_ID.trustStore`, i.e. set custom  truststore specifically for this provider
 - `providers.PROVIDER_ID.description`, i.e. a human-friendly description of the provider, such as a full name instead of an acronym
 
 Please be sure to replace PROVIDER_ID with the id of the provider you wish to change (e.g. ECB, ISTAT, OECD, etc.). For example, in order to turn compression off for the ECB web service:
@@ -98,7 +101,7 @@ Please be sure to replace PROVIDER_ID with the id of the provider you wish to ch
 
 The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
 
-`sdmx.lang = it`
+`sdmx.lang = it,fr,en`  **sets the preferred langages priority to italian, french and english**
 
 ### Eurostat delayed response
 
@@ -112,6 +115,23 @@ The UIS provider requires an API key to be set in the query. This key will be in
 
 `uis.api.key = <your key>`
 
+### Save XML files locally
+
+This property, that has to be configured to point to an existing local directory, will enable saving the XML files that are received from the providers
+
+`xml.dump.prefix=/full/path/to/local/directory`
+
+### Metadata descriptions
+
+By default the SDMX connectors show only the ids of the dimension and attribute codes. If needed, they can be configured to how the code descriptions too
+
+- **default: only the code is displayed** <br>
+`handle.sdmx.codes = code` 
+- **only the description is displayed** <br>
+`handle.sdmx.codes = description` 
+- **codes and descriptions: code(description)** <br> 
+`handle.sdmx.codes = both` 
+
 ### Excel specific properties
 
 The default order for the observations is by increasing time. If you want to change it you can use the **reverse.dump** key:
@@ -121,3 +141,4 @@ The default order for the observations is by increasing time. If you want to cha
 The results can be obtained as a table by setting the **table.dump** key:
 
 `table.dump = true`
+
