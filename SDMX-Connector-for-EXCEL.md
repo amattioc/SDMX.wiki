@@ -22,7 +22,11 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 * **SDMX_JAVA** the pointer to the java executable you want to use (not necessary if you have a system configured one)
 
-> NOTE: the macro can be made available to users in many different ways. The vba code can even be used to create an excel add-in that, once installed and activated, makes the macro available in every excel worksheet. Anyway these arguments will not be covered by this wiki.
+> NOTE 1: As an alternative to the environment variables it is possible to configure the above characteristics by means of a specific worksheet called **SDMX SETTINGS**. Once the worksheet has been created, the path to the SDMX.jar library can be set in cell A1, the path to the configuration file in cell B1 and the path to the java executable in cell C1. See the following image as an example. This configuration is active only for the single workbook.
+
+![My image](https://user-images.githubusercontent.com/8512242/39627893-93c56bf0-4fa7-11e8-8185-79c5c90b1292.png)
+
+> NOTE 2: the macro can be made available to users in many different ways. The vba code can even be used to create an excel add-in that, once installed and activated, makes the macro available in every excel worksheet. Anyway these arguments will not be covered by this wiki.
 
 ### How to use it
 Once the macro is called, it will look for the needed parameters in the active worksheet:
