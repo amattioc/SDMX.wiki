@@ -40,19 +40,19 @@ Get data and metadata: **getTimeSeries** command. This command can take the foll
 Examples:
 
 **single time series, freq=A, CURRENCY=USD**  <br>
-`getTimeSeries ECB EXR.A.USD.EUR.SP00.A`
+`getTimeSeries ECB EXR/A.USD.EUR.SP00.A`
   
 **multiple time series, FREQUENCY=A (annual), all currencies**  <br>
-`getTimeSeries ECB EXR.A..EUR.SP00.A`
+`getTimeSeries ECB EXR/A..EUR.SP00.A`
 
 **same as above, include metadata and force current dataset clearing**  <br>
-`getTimeSeries ECB EXR.A..EUR.SP00.A "" "" 1 1`
+`getTimeSeries ECB EXR/A..EUR.SP00.A "" "" 1 1`
 
 **multiple time series, FREQUENCY=A (annual), all currencies, from year 2000 to 2010**  <br>
-`getTimeSeries ECB EXR.A..EUR.SP00.A 2000 2010`
+`getTimeSeries ECB EXR/A..EUR.SP00.A 2000 2010`
 
 **get data and metadata, FREQUENCY=A (annual), GBP and USD currencies**  <br>
-`getTimeSeries ECB EXR.A.USD+GBP.EUR.SP00.A "" "" 1`
+`getTimeSeries ECB EXR/A.USD+GBP.EUR.SP00.A "" "" 1`
 
 **same as above, get metadata only and clear the current dataset**  <br>
-`getTimeSeries ECB EXR.A.USD+GBP.EUR.SP00.A "" "" 2 1`
+`getTimeSeries ECB EXR/A.USD+GBP.EUR.SP00.A "" "" 2 1`
