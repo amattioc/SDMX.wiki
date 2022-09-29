@@ -21,7 +21,7 @@ The tokens that have to be used to identify dimension values are the codes decla
 
 So, if we want to retrieve a time series from the EXR dataflow, we'll have to build a resource identifier that is made of **6 tokens**: one representing the flow (always the first) and the others representing legal values for each dimension, **in the very same order as they are declared in the DSD of the flow**
 
-An example is **EXR.A.USD.EUR.SP00.A**, that means:
+An example is **EXR/A.USD.EUR.SP00.A**, that means:
 
 * **EXR**: the flow
 * **A**: code for _FREQ_ dimension
@@ -35,21 +35,21 @@ An example is **EXR.A.USD.EUR.SP00.A**, that means:
 ## Special keys
 Two special keys are supported in data queries:
 
-1. The wildcard '\*' (or empty character) means **all the available codes**
-2. The '+' (or '|' character) means a logic **OR** and can be used to query multiple codes.
+1. The wildcard (an empty character) means **all the available codes**
+2. The '+' means a logic **OR** and can be used to query multiple codes.
 
 Examples of usage for this characters:
 
-`EXR..USD.EUR.SP00.A` or `EXR.*.USD.EUR.SP00.A`
+`EXR/.USD.EUR.SP00.A`
 queries all available frequencies
 
-`EXR.A+M.USD.EUR.SP00.A` or `EXR.A|M.USD.EUR.SP00.A`
+`EXR/A+M.USD.EUR.SP00.A` 
 queries Annual and Monthly frequencies
 
 ## Multiple requests
 You can query multiple time series (also from different data flows) in a single request by means of the ';' separator. As an example the query
 
-`EXR.A.USD.EUR.SP00.A;EXR.A.GBP.EUR.SP00.A;EXR.M.USD.EUR.SP00.A`
+`EXR/A.USD.EUR.SP00.A;EXR/A.GBP.EUR.SP00.A;EXR/M.USD.EUR.SP00.A`
 
 will return 3 time series.
 
@@ -59,13 +59,13 @@ This method is less efficient, as it performs multiple separate requests, but it
 The time constraints can be added in various formats. Following you can check some of them.
 
 `# select years`<br>
-`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000', '2001')`<br>
+`getTimeSeries('ECB', 'EXR/D.USD.EUR.SP00.A', '2000', '2001')`<br>
 `# select months`<br>
-`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-01', '2000-12')`<br>
+`getTimeSeries('ECB', 'EXR/D.USD.EUR.SP00.A', '2000-01', '2000-12')`<br>
 `# select quarters`<br>
-`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-Q1', '2000-Q2')`<br>
+`getTimeSeries('ECB', 'EXR/D.USD.EUR.SP00.A', '2000-Q1', '2000-Q2')`<br>
 `# select days`<br>
-`getSDMX('ECB', 'EXR.D.USD.EUR.SP00.A', '2000-01-01', '2000-01-31')`
+`getTimeSeries('ECB', 'EXR/D.USD.EUR.SP00.A', '2000-01-01', '2000-01-31')`
 
 ## Useful Links
 * **sdmx-twg on github**<br>
