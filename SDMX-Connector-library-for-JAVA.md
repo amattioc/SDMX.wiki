@@ -34,7 +34,7 @@ The java library can be used:
 
 Examples for the last use case:
 
-` java -classpath SDMX.jar it.bancaditalia.oss.sdmx.util.GetTimeSeries ECB EXR.A.USD.EUR.SP00.A` <br>
+` java -classpath SDMX.jar it.bancaditalia.oss.sdmx.util.GetTimeSeries ECB EXR/A.USD.EUR.SP00.A` <br>
 
 ` java -jar SDMX.jar`
 
