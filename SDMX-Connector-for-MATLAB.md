@@ -68,16 +68,16 @@ As an alternative, we can explore all the metadata of interest with the graphica
 Finally, let's **get some data** (I guess this is what you really want...)
 
 **single time series, freq=A, CURRENCY=USD**  <br>
-`result = getTimeSeries('ECB', 'EXR.A.USD.EUR.SP00.A') `
+`result = getTimeSeries('ECB', 'EXR/A.USD.EUR.SP00.A') `
   
 **multiple time series, FREQUENCY=A (annual), all currencies**  <br>
-`result = getTimeSeries('ECB', 'EXR.A.*.EUR.SP00.A') ` 
+`result = getTimeSeries('ECB', 'EXR/A..EUR.SP00.A') ` 
 
 **multiple time series, all currencies, freq = A or M (monthly)**  <br>
-`result = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
+`result = getTimeSeries('ECB', 'EXR/M+A..EUR.SP00.A') ` 
 <br>
 > NOTE: data calls will return a **cell array** of **timeseries** classes.  The time series metadata is stored in the **UserData** slot
 
-If you prefer to work with a MATLAB **table** you can use the **sdmxtable** function to convert the series list. This is supported only in MATLAB 2013B and higher versions (when the tables were introduced).
+If you prefer to work with a MATLAB **table** you can use the **getTimeSeriesTable** function to get it. This is supported only in MATLAB 2013B and higher versions (when the tables were introduced).
 <br><br>
-`tstable = sdmxtable(result , true) `
+`tstable = getTimeSeriesTable('ECB', 'EXR/M+A..EUR.SP00.A') ` 
