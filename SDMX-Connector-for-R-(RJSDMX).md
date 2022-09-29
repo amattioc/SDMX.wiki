@@ -80,17 +80,17 @@ As an alternative, we can explore all the metadata of interest with the graphica
 Finally, let's **get some data** (I guess this is what you really want...)
 
 **single time series, freq=A, CURRENCY=USD**  <br>
-`tsList = getTimeSeries('ECB', 'EXR.A.USD.EUR.SP00.A') `
+`tsList = getTimeSeries('ECB', 'EXR/A.USD.EUR.SP00.A') `
   
 **multiple time series, FREQUENCY=A (annual), all currencies**  <br>
-`tsList = getTimeSeries('ECB', 'EXR.A.*.EUR.SP00.A') ` 
+`tsList = getTimeSeries('ECB', 'EXR/A..EUR.SP00.A') ` 
 
 **multiple time series, all currencies, freq = A or M (monthly)**  <br>
-`tsList = getTimeSeries('ECB', 'EXR.M+A.*.EUR.SP00.A') ` 
+`tsList = getTimeSeries('ECB', 'EXR/M+A..EUR.SP00.A') ` 
 <br><br>
-If you prefer to work with data.frames, you can convert the result zoo list using the **sdmxdf** function:
+If you prefer to work with data.frames, you can use the **getTimeSeriesTable** function:
 <br><br>
-`ddf = sdmxdf(tslist, meta=T)`
+`ddf = getTimeSeriesTable('ECB', 'EXR/M+A..EUR.SP00.A') ` 
 
 
 The **Reference Manual** for the latest CRAN version can be found [HERE](http://cran.r-project.org/web/packages/RJSDMX/RJSDMX.pdf)
