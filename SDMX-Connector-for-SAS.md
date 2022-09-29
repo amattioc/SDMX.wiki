@@ -36,12 +36,12 @@ Get data and metadata: **gettimeseries** command. This command can take the foll
 Examples:
 
 **single time series, freq=A, CURRENCY=USD**  <br>
-`%gettimeseries(provider="ECB", tsKey="EXR.A.USD.EUR.SP00.A"); `
+`%gettimeseries(provider="ECB", tsKey="EXR/A.USD.EUR.SP00.A"); `
   
 **multiple time series, FREQUENCY=A (annual), all currencies**  <br>
-`%gettimeseries(provider="ECB", tsKey="EXR.A.*.EUR.SP00.A"); ` 
+`%gettimeseries(provider="ECB", tsKey="EXR/A..EUR.SP00.A"); ` 
 
 **get data and metadata**  <br>
-`%gettimeseries(provider="ECB", tsKey="EXR.A.*.EUR.SP00.A", metadata=1); ` 
+`%gettimeseries(provider="ECB", tsKey="EXR/A..EUR.SP00.A", metadata=1); ` 
 
 > NOTE: data results will be stored to a **sdmxdata** dataset. If enabled, metadata results will be stored to **sdmxmetadata** (for the time series level dimensions and attributes) and **sdmxobservationsmetadata** (for the observation level attributes). 
