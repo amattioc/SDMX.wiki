@@ -15,7 +15,7 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 If you use MATLAB 2015A or higher, you can install it as a **custom toolbox**. For earlier versions you'll have to follow the manual installation steps.
 
-### Custom Toolbox Installation (only for MATLAB >= R2015A)
+### Custom Toolbox Installation (only for MATLAB)
 
 1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
 
@@ -25,7 +25,7 @@ If you use MATLAB 2015A or higher, you can install it as a **custom toolbox**. F
 
 More information about custom toolboxes can be found in the [MATLAB help pages](http://it.mathworks.com/help/matlab/matlab_prog/create-and-share-custom-matlab-toolboxes.html)
 
-### Manual Installation (MATLAB < R2015A)
+### Manual Installation (MATLAB)
 
 1. Download the latest stable release of the tar.gz package (file name: **matlabsdmx.tar.gz**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
 
