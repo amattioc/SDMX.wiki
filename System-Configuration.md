@@ -67,12 +67,6 @@ By default all network timeouts (read and connect) are set to 0 (that means no t
 `connect.timeout = 60000` <br>
 `read.timeout = 60000`
 
-You can also override the timeouts for one provider only using the **PROVIDER_ID_read.timeout** and **PROVIDER_ID_connect.timeout** properties. E.g.:
-
-`# set 60 seconds` <br>
-`ECB.connect.timeout = 60000` <br>
-`ECB.read.timeout = 60000`
-
 ## Provider settings
 
 `IN PROGRESS....`
