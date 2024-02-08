@@ -75,25 +75,7 @@ You can also override the timeouts for one provider only using the **PROVIDER_ID
 
 ## Provider settings
 
-Sdmx Connectors is able, out of the box, to retrieve data from various data providers. Appropriate and well tested defaults are used for these builtin providers. However, should you ever need to overwrite these defaults, you can do so via properties. These properties are:
-
-- `providers.PROVIDER_ID.name`, i.e. the name identifying the provider
-- `providers.PROVIDER_ID.endpoint`, i.e. the URL that acts as entry point for the web service to be contacted
-- `providers.PROVIDER_ID.needsCredentials`, i.e. whether authentication is needed
-- `providers.PROVIDER_ID.needsURLEncoding`, i.e. whether it is necessary to percent-encode the URL
-- `providers.PROVIDER_ID.supportsCompression`, i.e. whether the provider can compress the data to be returned, using gzip
-- `providers.PROVIDER_ID.read.timeout`, i.e. set the read timeout for this provider
-- `providers.PROVIDER_ID.connect.timeout`, i.e. set the connecttimeout for this provider
-- `providers.PROVIDER_ID.trustStore`, i.e. set custom  truststore specifically for this provider
-- `providers.PROVIDER_ID.description`, i.e. a human-friendly description of the provider, such as a full name instead of an acronym
-
-Please be sure to replace PROVIDER_ID with the id of the provider you wish to change (e.g. ECB, ISTAT, OECD, etc.). For example, in order to turn compression off for the ECB web service:
-
-`providers.ECB.supportsCompression = false`
-
-> NOTE: this feature can be useful for adding new providers (only full SDMX 2.1) by configuration. For achieving this, the configuration key **external.providers** can be used. It has to contain a comma separated list of elements that correspond to the ids of the providers that you want to add. The remaining characteristics of the providers can be set using the previous configuration keys (note that **providers.PROVIDER_ID.endpoint** is mandatory) . E.g.: <br><br>
-`external.providers = TEST` <br>
-`providers.TEST.endpoint= http://example.provider`
+`IN PROGRESS....`
 
 ## Other settings
 
@@ -102,18 +84,6 @@ Please be sure to replace PROVIDER_ID with the id of the provider you wish to ch
 The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
 
 `sdmx.lang = it,fr,en`  **sets the preferred langages priority to italian, french and english**
-
-### Eurostat delayed response
-
-The Eurostat provider could, in case of large responses, return the results after a delay and in a specific URL location. The connector is able to handle this mechanism and, by default, it will poll the correct URL every **6 seconds** for **10 times**. If you want to change the maximum number of polling attempts, you can use the **late.response.retries** property. E.g.
-
-`late.response.retries = 20`
-
-### Save XML files locally
-
-This property, that has to be configured to point to an existing local directory, will enable saving the XML files that are received from the providers
-
-`xml.dump.prefix=/full/path/to/local/directory`
 
 ### Metadata descriptions
 
