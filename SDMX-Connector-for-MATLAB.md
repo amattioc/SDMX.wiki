@@ -17,7 +17,7 @@ If you use MATLAB 2015A or higher, you can install it as a **custom toolbox**. F
 
 ### Custom Toolbox Installation (only for MATLAB)
 
-1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
+1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). Alternatively you can download it from [MatlabCentral](https://it.mathworks.com/matlabcentral/fileexchange/156447-sdmx)
 
 2. From the MATLAB file explorer, double click the toolbox file
 
