@@ -29,7 +29,7 @@ Package installation in R is a simple and standard task and it can be done in se
 
 * **From github** :
 
-The latest package level can also be installed directly from the github repository, by means of the **devtools** package.
+The latest package level can also be installed directly from the github repository, by means of the **devtools** package. Alternatively you can manually download and install the package from one of the [releases](https://github.com/amattioc/SDMX/releases)
 
 `require(devtools)` <br>
 `install_github(repo = "amattioc/SDMX", subdir = "RJSDMX")`
