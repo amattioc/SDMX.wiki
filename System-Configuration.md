@@ -67,9 +67,30 @@ By default all network timeouts (read and connect) are set to 0 (that means no t
 `connect.timeout = 60000` <br>
 `read.timeout = 60000`
 
-## Provider settings
+## Providers
 
-`IN PROGRESS....`
+Additional providers can be configured by creating a [providers.properties](https://github.com/amattioc/SDMX/blob/master/JAVA/src/main/resources/it/bancaditalia/oss/sdmx/util/providers.properties)
+file. The following locations will be scanned in sequence for the file:
+* Any folder included in the Java classpath
+* The location defined by the Java system property "sdmx.providers.properties", if defined
+* The current working directory
+
+Note that the Java classpath and the working directory are as defined in the [Java Tutorial](https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html).
+
+This is how the file should be structured:
+
+```
+id     creds  compr  version  description            endpoint
+ECB  = false, true,  V2,      European Central Bank, https://data-api.ecb.europa.eu/service
+```
+
+where the fields are:
+* **name**: The id to assign to the provider
+* **creds**: a boolean indicating if the provider requires authentication
+* **compr**: a boolean indicating if the provider supports HTTP compression (generally true)
+* **version**: The SDMX REST API version supported by the provider: must be V2 for SDMX 2.1 and V3 for SDMX 3.0
+* **description**: A description of the provider (will appear in the Helper menu). *No commas*!
+* **endpoint**: The endpoint for the provider, with invalid characters correctly URL escaped.
 
 ## Other settings
 
