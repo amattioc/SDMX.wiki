@@ -2,7 +2,7 @@
 2. _[Configuration file location](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-location)_ <br>
 3. _[Configuring logs](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuring-logs)_ <br>
 4. _[Network settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings)_ <br>
-5. _[Provider settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#provider-settings)_ <br>
+5. _[Provider settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#additional-providers)_ <br>
 6. _[Other settings](https://github.com/amattioc/SDMX/wiki/System-Configuration#other-settings)_ <br>
 
 ## Configuration file behaviour
@@ -67,7 +67,7 @@ By default all network timeouts (read and connect) are set to 0 (that means no t
 `connect.timeout = 60000` <br>
 `read.timeout = 60000`
 
-## Providers
+## Additional Providers
 
 Additional providers can be configured by creating a [providers.properties](https://github.com/amattioc/SDMX/blob/master/JAVA/src/main/resources/it/bancaditalia/oss/sdmx/util/providers.properties)
 file. The following locations will be scanned in sequence for the file:
