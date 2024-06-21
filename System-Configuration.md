@@ -85,11 +85,11 @@ ECB  = false, true,  V2,      European Central Bank, https://data-api.ecb.europa
 ```
 
 where the fields are:
-* **name**: The id to assign to the provider
+* **id**: The id to assign to the provider, to be used in the API.
 * **creds**: a boolean indicating if the provider requires authentication
 * **compr**: a boolean indicating if the provider supports HTTP compression (generally true)
 * **version**: The SDMX REST API version supported by the provider: must be V2 for SDMX 2.1 and V3 for SDMX 3.0
-* **description**: A description of the provider (will appear in the Helper menu). *No commas*!
+* **description**: A description of the provider, that will appear in the SDMX Helper menu. **No commas**!
 * **endpoint**: The endpoint for the provider, with invalid characters correctly URL escaped.
 
 ## Other settings
