@@ -31,7 +31,7 @@ More information about custom toolboxes can be found in the [MATLAB help pages](
 
 2. Unzip/untar the bundle.
 
-3. Add the folder that you just unzipped to the **MATLAB search path**. This task can be accomplished in different ways. You can refer to the [MATLAB online help](http://it.mathworks.com/help/matlab/matlab_env/add-folders-to-search-path-upon-startup-on-unix-or-macintosh.html) for the most suitable one.
+3. Add the folder that you just unzipped to the **MATLAB search path**. This task can be accomplished in different ways. You can refer to the **MATLAB online help** for the most suitable one.
 
 ___
 
