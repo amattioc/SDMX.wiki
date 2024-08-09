@@ -10,20 +10,10 @@ The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/
 1. To clean the subtree, type:<br>
 `ant clean`
 
-2. To compile the code, type:<br>
-`ant compile`
-
-3. To build and install the java library, type:<br>
+3. To build the java library, type:<br>
 `ant dist`
 
-> This will also copy the generated jar file in the **dist** subdir and in the correct library directories of each connector (not STATA).
-
-* To build and install the java library for STATA (this will include the STATA specific classes and copy the file in the STATA project **jar** subdirectory):<br>
-`ant STATA`
-
-> The **STATA** task needs an extra java library (**stata-sfi.jar**) that is provided in the STATA installation. It is usually located in *[your_stata_dir]/ado/base/jar*. This jar has to be put in the **CLASSPATH** for the task to run successfully.<br>
-
-Note that it is also possible to build the project just using the JDK **javac** and **jar** standard commands. Refer to the JDK documentation for how to use them.
+> This will also copy the generated jar file in the **dist** subdir and in the correct library directories of each connector.
 
 ### How to use it
 The java library can be used:
