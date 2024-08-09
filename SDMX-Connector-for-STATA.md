@@ -12,7 +12,7 @@ The only part of the connector that needs to be built is the Java library. Instr
 
 1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the ado files from the **project STATA directory**.
 
-2. The ado files are such that, if located in a standard **[adopath](http://www.stata.com/help.cgi?adopath)**, they are immediately available to the user. For checking the configured adopath you can use the STATA command `sysdir`.
+2. The ado files are such that, if located in a standard **[adopath](http://www.stata.com/help.cgi?adopath)**, they are immediately available to the user. For checking the configured adopath you can use the STATA command `adopath`.
 
 3. The SDMX Java library (SDMX.jar) needs to be added to the STATA CLASSPATH. This can be achieved by copying it in a **jar** subdirectory of the same **adopath** directory that is used for the **ado files**. (Note that the STATA release directory structure is such that it can be copied as is in a STATA adopath and everything should be fine).
 
