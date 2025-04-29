@@ -80,8 +80,9 @@ Note that the Java classpath and the working directory are as defined in the [Ja
 This is how the file should be structured:
 
 ```
-id     creds  compr  version  description            endpoint
-ECB  = false, true,  V2,      European Central Bank, https://data-api.ecb.europa.eu/service
+#name   creds  compr  version  description (no commas!)  endpoint                                 avail
+ECB   = false, true,  V2,      European Central Bank,    https://data-api.ecb.europa.eu/service,  false
+
 ```
 
 where the fields are:
