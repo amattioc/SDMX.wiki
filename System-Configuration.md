@@ -92,6 +92,7 @@ where the fields are:
 * **version**: The SDMX REST API version supported by the provider: must be V2 for SDMX 2.1 and V3 for SDMX 3.0
 * **description**: A description of the provider, that will appear in the SDMX Helper menu. **No commas**!
 * **endpoint**: The endpoint for the provider, with invalid characters correctly URL escaped.
+* **avail**: a boolean indicating if the provider supports availability queries
 
 ## Other settings
 
