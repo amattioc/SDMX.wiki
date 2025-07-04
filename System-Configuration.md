@@ -94,6 +94,8 @@ where the fields are:
 * **endpoint**: The endpoint for the provider, with invalid characters correctly URL escaped.
 * **avail**: a boolean indicating if the provider supports availability queries
 
+> NOTE: we still support the possibility of adding new providers in the connectors configuration file, but this modality is deprecated and it will be removed in the future.
+
 ## Other settings
 
 ### Language
