@@ -51,9 +51,14 @@ If your proxy needs **authentication** (we only support kerberos and basic type)
 
 ### HTTPS and certificates
 
-If a provider uses the **HTTPS** protocol, the Java Virtual Machine has to be instructed for using a keystore where the provider certificates have been loaded. In this case you can use the following configuration property:
+If a provider uses the **HTTPS** protocol and the certificate is not accepted by default by JAVA, the Java Virtual Machine can be instructed 
+for using a keystore where the provider certificates have been loaded. In this case you can use the following configuration property:
 
 `javax.net.ssl.trustStore = full/path/to/your/KeyStore`
+
+You can also specify the type of trust store that you use:
+
+`javax.net.ssl.trustStore = PREFERRED_TYPE`
 
 If you want to temporarily disable certificate check (this is useful for testing purposes, but **not advisable** in general), you can do it using the following property:
 
