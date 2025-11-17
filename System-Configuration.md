@@ -58,7 +58,7 @@ for using a keystore where the provider certificates have been loaded. In this c
 
 You can also specify the type of trust store that you use:
 
-`javax.net.ssl.trustStore = PREFERRED_TYPE`
+`javax.net.ssl.trustStoreType = PREFERRED_TYPE`
 
 If you want to temporarily disable certificate check (this is useful for testing purposes, but **not advisable** in general), you can do it using the following property:
 
