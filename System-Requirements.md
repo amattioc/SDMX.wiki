@@ -10,9 +10,6 @@ The RJSDMX package is built and tested with **R 4.4.2**. Anyway there shouldn't 
 ## MATLAB
 The Connector for MATLAB has been tested on version **R2022a**
 
-## SAS
-The Connector for SAS has been tested on version **9.3**
-
 ## STATA
 The Connector for STATA has been tested on version **17**
 
