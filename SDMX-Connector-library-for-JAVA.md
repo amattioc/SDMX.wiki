@@ -1,19 +1,4 @@
-The SDMX java library contains all the code for SDMX query building, data and metadata parsing and web services interaction. It has initially been developed for handling **SOAP SDMX 2.0** web services and lately modified to support **SDMX 2.1 REST** web services. 
-
-Custom providers (e.g. sdmx v2.0) are supported implementing specific classes. The class diagram below clarifies the role of the most important classes.
-
-![SDMX Class Diagram](https://github.com/amattioc/SDMX/blob/master/docs/resources/sdmx21.png)
-
-### How to build it
-The java sources are in the [JAVA](https://github.com/amattioc/SDMX/tree/master/JAVA) subtree of the project. We describe the steps for building by means of the **ant** tool. You can nevertheless use your favourite ide or tools for accomplishing this task.
-
-1. To clean the subtree, type:<br>
-`ant clean`
-
-3. To build the java library, type:<br>
-`ant dist`
-
-> This will also copy the generated jar file in the **dist** subdir and in the correct library directories of each connector.
+The SDMX java library contains all the code for SDMX query building, data and metadata parsing and web services interaction. 
 
 ### How to use it
 The java library can be used:
