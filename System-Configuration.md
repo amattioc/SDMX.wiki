@@ -108,25 +108,3 @@ where the fields are:
 The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
 
 `sdmx.lang = it,fr,en`  **sets the preferred langages priority to italian, french and english**
-
-### Metadata descriptions
-
-By default the SDMX connectors show only the ids of the dimension and attribute codes. If needed, they can be configured to how the code descriptions too
-
-- **default: only the code is displayed** <br>
-`handle.sdmx.codes = code` 
-- **only the description is displayed** <br>
-`handle.sdmx.codes = description` 
-- **codes and descriptions: code(description)** <br> 
-`handle.sdmx.codes = both` 
-
-### Excel specific properties
-
-The default order for the observations is by increasing time. If you want to change it you can use the **reverse.dump** key:
-
-`reverse.dump = true`
-
-The results can be obtained as a table by setting the **table.dump** key:
-
-`table.dump = true`
-
