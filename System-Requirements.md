@@ -2,7 +2,7 @@
 Most of the plugins have been tested on **Windows 11**  and some **Linux** flavours. RJSDMX should also work in **MAC** environments, but this has not been explicitly tested.
 
 ## JAVA
-The java library is currently built with **Java 11** and tested with **Java 11** and with **Java 17**. 
+The java library is currently built with **Java 8** and tested with **Java 11** and with **Java 17**. 
 
 ## R
 The RJSDMX package is built and tested with **R 4.5.3**. Anyway there shouldn't be any problems rebuilding and running it with other versions of R.
