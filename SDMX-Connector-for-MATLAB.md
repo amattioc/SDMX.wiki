@@ -4,18 +4,9 @@ All the instructions that follow refer to linux, but they can be easily adapted 
 
 ***
 
-## How to build it
-The only part of the connector that needs to be built is the Java library. Instructions can be found [in the java section](https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA#how-to-build-it)
-
-> NOTE: building the java library is not strictly necessary. A jar file, ready to be used, can be found in the release **lib** subdirectory
-
-***
-
 ## How to install it
 
-If you use MATLAB 2015A or higher, you can install it as a **custom toolbox**. For earlier versions you'll have to follow the manual installation steps.
-
-### Custom Toolbox Installation (only for MATLAB)
+### Custom Toolbox Installation
 
 1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). Alternatively you can download it from [MatlabCentral](https://it.mathworks.com/matlabcentral/fileexchange/156447-sdmx)
 
@@ -24,14 +15,6 @@ If you use MATLAB 2015A or higher, you can install it as a **custom toolbox**. F
 3. Click install in the installation dialog.
 
 More information about custom toolboxes can be found in the [MATLAB help pages](http://it.mathworks.com/help/matlab/matlab_prog/create-and-share-custom-matlab-toolboxes.html)
-
-### Manual Installation (MATLAB)
-
-1. Download the latest stable release of the tar.gz package (file name: **matlabsdmx.tar.gz**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
-
-2. Unzip/untar the bundle.
-
-3. Add the folder that you just unzipped to the **MATLAB search path**. This task can be accomplished in different ways. You can refer to the **MATLAB online help** for the most suitable one.
 
 ___
 
