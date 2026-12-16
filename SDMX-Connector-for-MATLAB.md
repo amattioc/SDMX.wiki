@@ -1,28 +1,25 @@
 **MatSDMX** is the SDMX Connector for MATLAB. 
 
-All the instructions that follow refer to linux, but they can be easily adapted to Windows installations.
+## Installation
 
-***
+1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
 
-## How to install it
+The toolbox can alternatively be downloaded from [MatlabCentral](https://it.mathworks.com/matlabcentral/fileexchange/156447-sdmx) 
+some days after the Github Release will be published.
 
-### Custom Toolbox Installation
+1. From the MATLAB file explorer, double click the toolbox file
 
-1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). Alternatively you can download it from [MatlabCentral](https://it.mathworks.com/matlabcentral/fileexchange/156447-sdmx)
-
-2. From the MATLAB file explorer, double click the toolbox file
-
-3. Click install in the installation dialog.
+1. Click install in the installation dialog.
 
 More information about custom toolboxes can be found in the [MATLAB help pages](http://it.mathworks.com/help/matlab/matlab_prog/create-and-share-custom-matlab-toolboxes.html)
 
-___
+## Configuration
 
-If necessary, override the default configuration by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour). **This is particularly necessary if you want to run the connector in an environment that connects to the internet by means of a [proxy](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).**
+The default configuration can be overriden by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour).
 
-***
+This is particularly necessary if you want to run the connector in an environment that connects to the internet by means of a [HTTP proxy server](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).
 
-## How to use it
+## Usage
 
 **Help pages** can be obtained in the usual way:
 
