@@ -13,6 +13,12 @@ The connector reads the configuration just once, when the java library is first 
 ## Configuration file location
 The connector looks for the configuration file in the current directory first and, if the file is not found, it tries to read the **SDMX_CONF** environment variable. If this variable is not set or the file is not found again, a default configuration is applied (default configuration should fit most environments, anyway). 
 
+## Language
+
+The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
+
+`sdmx.lang = it,fr,en`  **sets the preferred langages priority to italian, french and english**
+
 ## Configuring logs
 The tracing level is set, by default, to **INFO** and writes to stdout. To modify it you can change some of the following parameters:
 
@@ -24,7 +30,9 @@ The tracing level is set, by default, to **INFO** and writes to stdout. To modif
 `java.util.logging.ConsoleHandler.formatter = java.util.logging.SimpleFormatter` <br>
 
 You can modify the trace level, format and destination. Refer to the Java Util Logging documentation for details.
+
 ## Network settings
+
 If you have to use the connectors through a proxy, you can instruct the conncectors about it. If you have just a proxy in your environment, the **http.proxy.default** key should fit all your needs. However, if needed, you can also specify different provider URLs for different proxies, adding **http.proxy.name0**, **http.proxy.name0.urls**, **http.proxy.name1**, **http.proxy.name1.urls**, etc.
 <br><br>
 `#### Network configuration` <br>
@@ -32,9 +40,9 @@ If you have to use the connectors through a proxy, you can instruct the conncect
 `http.proxy.name0 = yourProxyHostname0:yourProxyPort0` <br>
 `http.proxy.name0.urls = sdw-wsrest.ecb.europa.eu,stats.oecd.org, ... ` <br>
 
-If your proxy needs **authentication** (we only support kerberos and basic type), you can specify it by the following entries:
+If your proxy needs **http authentication**, you can specify it by the following entries:
 
-**KERBEROS**
+**NEGOTIATE/KERBEROS**
 
 `http.auth.preference = Kerberos  ` <br>
 `java.security.krb5.conf = yourKRB5ConfigurationFile` <br>
@@ -98,13 +106,3 @@ where the fields are:
 * **description**: A description of the provider, that will appear in the SDMX Helper menu. **No commas**!
 * **endpoint**: The endpoint for the provider, with invalid characters correctly URL escaped.
 * **avail**: a boolean indicating if the provider supports availability queries
-
-> NOTE: we still support the possibility of adding new providers in the connectors configuration file, but this modality is deprecated and it will be removed in the future.
-
-## Other settings
-
-### Language
-
-The default language of the connectors is English. This means that, if names and descriptions for the SDMX elements are found in multiple languages, they will be returned in english (if present). To change the preferred language you can use the **sdmx.lang** property to a valid locale. E.g.:
-
-`sdmx.lang = it,fr,en`  **sets the preferred langages priority to italian, french and english**
