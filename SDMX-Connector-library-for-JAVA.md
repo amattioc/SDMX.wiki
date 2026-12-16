@@ -1,7 +1,7 @@
 The SDMX java library contains all the code for SDMX query building, data and metadata parsing and web services interaction;
 it is the foundation of all the packages build for other languages.
 
-### How to use it
+## Usage
 
 The java library can also be used:
 
@@ -17,5 +17,5 @@ Examples for the last use case:
 The last line will open the SDMX Helper tool, a nice GUI that helps browsing the provider contents and builds sdmx queries. 
 > On Windows the helper can be also started by double clicking the jar file. (Only if the jar file type is associated to java)
 
-![SDMX Helper](https://github.com/amattioc/SDMX/blob/master/docs/resources/helper.png)
+![SDMX Helper](images/helper.png)
 
