@@ -1,9 +1,10 @@
-The SDMX java library contains all the code for SDMX query building, data and metadata parsing and web services interaction. 
+The SDMX java library contains all the code for SDMX query building, data and metadata parsing and web services interaction;
+it is the foundation of all the packages build for other languages.
 
 ### How to use it
-The java library can be used:
 
-* inside the specific connector (see wiki pages for each of them) 
+The java library can also be used:
+
 * as a Java component in hosting Java projects
 * as a standalone java application, for command line interactions
 
