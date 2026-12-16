@@ -1,23 +1,10 @@
 **RJSDMX** is a standard [R](http://www.r-project.org/) package. 
 
-All the instructions that follow refer to linux.
-
-***
-
-### How to install it
+## Installation
 
 * **From [CRAN](http://cran.r-project.org/web/packages/RJSDMX/index.html)**: 
 
 Package installation in R is a simple and standard task and it can be done in several ways. For more information, from R type `help(INSTALL)` or `help("install.packages")`
-
-> Note that in CRAN we'll not upload all the release that we produce. If you want to be at the latest level we suggest to install from github.
-
-* **From github** :
-
-The latest package level can also be installed directly from the github repository, by means of the **devtools** package. Alternatively you can manually download and install the package from one of the [releases](https://github.com/amattioc/SDMX/releases)
-
-`require(devtools)` <br>
-`install_github(repo = "amattioc/SDMX", subdir = "RJSDMX")`
 
 > NOTE:
 >
@@ -27,11 +14,13 @@ unset the **JAVA_HOME** environment variable before loading **rJava** or attempt
 >`if (Sys.getenv("JAVA_HOME")!="") Sys.setenv(JAVA_HOME="")`
 >
 
-If necessary, override the default configuration by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour). **This is particularly necessary if you want to run the connector in an environment that connects to the internet by means of a [proxy](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).**
+## Configuration
 
-***
+The default configuration can be overriden by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour). 
 
-### How to use it
+This is particularly necessary if you want to run the connector in an environment that connects to the internet by a [HTTP proxy server](https://github.com/amattioc/SDMX/wiki/System-Configuration#network-settings).**
+
+## Usage
 
 As a preliminary step, **the package has to be loaded**:
 
@@ -80,11 +69,4 @@ If you prefer to work with data.frames, you can use the **getTimeSeriesTable** f
 `ddf = getTimeSeriesTable('ECB', 'EXR/M+A..EUR.SP00.A') ` 
 
 
-The **Reference Manual** for the latest CRAN version can be found [HERE](http://cran.r-project.org/web/packages/RJSDMX/RJSDMX.pdf)
-
-***
-
-
-> NOTE about the package configuration:
->
-> By default the package uses the configuration file (**configuration.properties**) that is installed from the source inst/ directory into R library package directory.  If you want to  change the configuration for all users of the package in this library then you can modify this file. If you want to point to a different configuration file, refer to the main [configuration](https://github.com/amattioc/SDMX/wiki/System-Configuration) page of this wiki. (Individual users can also specify a configuration file in their home directory).
+The **Reference Manual** for the latest CRAN version can be found [HERE](http://cran.r-project.org/web/packages/RJSDMX/RJSDMX.pdf).
