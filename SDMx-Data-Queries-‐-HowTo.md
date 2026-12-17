@@ -5,7 +5,7 @@
 
 
 ## Creating data constraints
-A data query is a sequence of tokens that uniquely identifies the resource in the SDMX provider. We'll refer to this sequence as the **SDMX identifier** of the resource. The identifier depends on the structure (DSD) of the dataflow that contains the resource.
+A data query is a sequence of tokens that uniquely identifies the resource in the SDMx provider. We'll refer to this sequence as the **SDMx identifier** of the resource. The identifier depends on the structure (DSD) of the dataflow that contains the resource.
 
 Let's use the **EXR** dataflow from ECB as an example. The [DSD](http://sdw-wsrest.ecb.europa.eu/service/datastructure/ECB/ECB_EXR1) for this dataflow declares 5 dimensions:
 
