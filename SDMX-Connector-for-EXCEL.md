@@ -4,7 +4,7 @@ The connector has been built and tested for Excel 2010. In order to use it with 
 
 1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases) page and unpack it. Get the vba module files from the **EXCEL directory**.
 
-2. Import the SDMX module in the worksheet where you want the macro to be available. This can be achieved by importing the _getTimeSeries.bas_ file in the **Excel Visual Basic Editor** (available in the **Excel Developer tab**).
+2. Import the SDMx module in the worksheet where you want the macro to be available. This can be achieved by importing the _getTimeSeries.bas_ file in the **Excel Visual Basic Editor** (available in the **Excel Developer tab**).
 
 3. The getTimeSeries macro should now be available in the worksheet. To complete the configuration you could need to configure the following **environment variables:**
 
