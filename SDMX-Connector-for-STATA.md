@@ -1,4 +1,4 @@
-## How to install it
+## Installation
 
 1. Download the latest stable release from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases)
    page. You may use any tools such as `tar` (Linux/Mac) or `7zip` (Windows) to unpack the archive into a folder of your choice.
@@ -15,7 +15,7 @@ If you need more information about the STATA and JAVA integration, you can refer
 
 ***
 
-## How to use it
+## Usage
 
 Calling the graphical SDMX helper: **sdmxHelp** command. Just type:
 
