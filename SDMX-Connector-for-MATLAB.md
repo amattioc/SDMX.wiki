@@ -2,16 +2,17 @@
 
 ## Installation
 
-1. Download the latest stable release of the toolbox (file name: **MatSDMX.mltbx**) from the **downloads section** of the [releases](https://github.com/amattioc/SDMX/releases). 
+The MatSDMX toolbox is available to MATLAB users through MATLAB Central, and it can be installed on both Desktop and Online MATLAB releases.
 
-The toolbox can alternatively be downloaded from [MatlabCentral](https://it.mathworks.com/matlabcentral/fileexchange/156447-sdmx) 
-some days after the Github Release will be published.
+1. Open the Add-on manager in your MATLAB installation
 
-1. From the MATLAB file explorer, double click the toolbox file
+1. Search for SDMX, or scroll down to find the SDMX toolbox
 
-1. Click install in the installation dialog.
+1. Click the install button.
 
-More information about custom toolboxes can be found in the [MATLAB help pages](http://it.mathworks.com/help/matlab/matlab_prog/create-and-share-custom-matlab-toolboxes.html)
+Alternatively, you can download the MatSDMX.mtlbx file from the [latest GitHub release](https://github.com/amattioc/SDMX/releases/latest).
+
+NOTE: On MATLAB Online, the toolbox automatically downloads and installs a suitable JRE from Eclipse Adoptium to your MATLAB Drive. Make sure that you have at least 50MB of free space available on it or the download may fail.
 
 ## Configuration
 
