@@ -1,4 +1,4 @@
-**MatSDMX** is the SDMX Connector for MATLAB. 
+**MatSDMX** is the SDMx Connector for MATLAB. 
 
 ## Installation
 
@@ -6,7 +6,7 @@ The MatSDMX toolbox is available to MATLAB users through [MATLAB Central](https:
 
 1. Open the Add-on manager in your MATLAB installation
 
-1. Search for SDMX, or scroll down to find the SDMX toolbox
+1. Either search for MatSDMX, or scroll down to find the MatSDMX toolbox
 
 1. Click the install button.
 
