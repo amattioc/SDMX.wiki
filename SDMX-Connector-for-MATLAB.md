@@ -12,16 +12,17 @@ The MatSDMX toolbox is available to MATLAB users through [MATLAB Central](https:
 
 Alternatively, you can download the MatSDMX.mtlbx file from the [latest GitHub release](https://github.com/amattioc/SDMX/releases/latest).
 
-NOTE: On MATLAB Online, the toolbox automatically downloads and installs a suitable JRE from Eclipse Adoptium to your MATLAB Drive. Make sure that you have at least 50MB of free space available on it or the download may fail.
+NOTE: On MATLAB Online, the toolbox automatically downloads and installs a suitable JRE from the [Eclipse Adoptium project](https://adoptium.net/)
+to your MATLAB Drive. Make sure that you have at least 50MB of free space available on it or the download may fail.
 
 ## Configuration
 
 If you are on a desktop installation, make sure that you have a JRE 11 installed and configured. You may type `jenv().Version` at the 
 MATLAB prompt to check that Java is installed and that its version is greater or equal to 11.
 
-If you are on MATLAB Online, the toolbox will download and cache a suitable JRE from Eclipse Adoptium into your MATLAB Drive, and then
-it will install and use it automatically. Make sure that the JRE was not loaded before using the connectors (i.e. in your startup file);
-you can use `jenv().Status == 'notloaded'` to make sure that toolbox is able to load the required JRE.
+If you are on MATLAB Online, the toolbox will download and cache a suitable JRE from the [Eclipse Adoptium project](https://adoptium.net/)
+into your MATLAB Drive, and then it will install and use it automatically. Make sure that the JRE was not loaded before using the 
+connectors (i.e. in your startup file); you can use `jenv().Status == 'notloaded'` to make sure that toolbox is able to load the required JRE.
 
 The default configuration can be overriden by means of a custom [configuration file](https://github.com/amattioc/SDMX/wiki/System-Configuration#configuration-file-behaviour).
 
